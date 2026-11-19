@@ -208,7 +208,7 @@
 - id: Ogawa:2026opj
   type: publications
   kind: paper
-  status: preprint
+  status: published
   authors:
   - Shoya Ogawa
   - Okuto Morikawa
@@ -238,6 +238,9 @@
   researchmap_type: misc
   researchmap_url: https://researchmap.jp/o-morikawa/misc/53573333
   researchmap_profile_url: https://researchmap.jp/o-morikawa
+  journal: Eur. Phys. J. C
+  volume: XX
+  pages: XX
 - id: Ogawa:2026veu
   type: publications
   kind: paper

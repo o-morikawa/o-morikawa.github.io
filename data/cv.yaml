@@ -1,3 +1,9 @@
+- id: cv-activity-2026-11-review-mathematical-reviews-mathscinet-of-t-tlas-on-the-preserva
+  type: cv
+  kind: activity
+  title_en: Review (Mathematical Reviews / MathSciNet) of T. Tlas, ``On the preservation of quasilocality by the integration-out transformation,'' Ann. Henri Poincar\'e 27 (2026), no. 7, 2723
+  start_date: 2026-11
+  source: cv.tex
 - id: cv-science-lab-2026b
   type: cv
   kind: teaching
@@ -1219,7 +1225,7 @@
 - id: cv-mentorship-abe
   type: cv
   kind: mentorship
-  title_en: Motokazu Abe
+  title_en: Motokazu Abe  ]
   title_ja: null
   start_date: 2021-04
   end_date: 2026-03
