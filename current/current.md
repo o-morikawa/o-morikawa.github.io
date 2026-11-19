@@ -186,6 +186,7 @@ lang: en
 
 1. S. Ogawa, O. Morikawa and T. Hirose,  
    "Quasinormal modes and continuum response of de Sitter black holes via complex scaling method,"  
+   EPJC (2026)
    [arXiv:2605.03277 (hep-th)](https://arxiv.org/abs/2605.03277),
    [INSPIRE](https://inspirehep.net/literature/3152042).  
 
@@ -248,6 +249,11 @@ lang: en
    Tata Institute of Fundamental Research (TIFR), Mumbai.  
 
 ## 学術雑誌等又は商業誌における解説
+
+1. O. Morikawa,  
+   Review (Mathematical Reviews / MathSciNet) of T. Tlas,
+   "On the preservation of quasilocality by the integration-out transformation,"
+   Ann. Henri Poincaré 27 (2026), no. 7, 2723
 
 1. O. Morikawa,  
    Review (Mathematical Reviews / MathSciNet) of J. A. Borrego-Morell and B. Shapiro,
