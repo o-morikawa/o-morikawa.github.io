@@ -152,6 +152,27 @@ lang: en
    "Depicting renormalization group flow based on gradient flow,"  
 
 1. O. Morikawa,  
+   "Sectorwise contributions of Tanizaki--\"Unsal semiclassics in the refined Gribov--Zwanziger framework,"  
+   [arXiv:27xx.xxxxx (hep-th)].  
+
+1. T. Hirose, S. Ogawa and O. Morikawa,  
+   "Does an exceptional point enhance or suppress the Sommerfeld effect?,"
+   [arXiv:27xx.xxxxx (hep-ph)].  
+
+1. O. Morikawa, S. Ogawa and T. Hirose,  
+   "Numerical stability of black-hole response at exceptional points from Riesz contour moments,"  
+   [arXiv:26xx.xxxxx (hep-th)].  
+
+1. S. Ogawa, T. Hirose and O. Morikawa,  
+   "Kerr quasinormal modes and excitation factors from complex scaling,"  
+   [arXiv:26xx.xxxxx (hep-th)].  
+
+1. O. Morikawa and S. Onoda,  
+   "Exact bosonized phases as a benchmark for the lattice $\eta$ invariant
+in two dimensions,"  
+   [arXiv:2612.xxxxx (hep-lat)].  
+
+1. O. Morikawa,  
    "The Changing Meaning of One-Loop Exactness in $\mathcal{N}=2$ Supersymmetric Yang–Mills Theory,"  
    [INSPIRE](https://inspirehep.net/literature/3213525),
    [Zenodo](https://doi.org/10.5281/zenodo.23168337).  
