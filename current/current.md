@@ -138,12 +138,11 @@ lang: en
    "Numerical simulation of finite-temperature (de)confining phase of the 't Hooft partition function,"  
 
 1. O. Fukushima, R. Hamazaki, O. Morikawa and S. Onoda,  
-   "ETH,"  
+   "ETH under non-invertible symmetry,"  
 
 1. S. Ogawa, T. Hirose and O. Morikawa,  
    "Black hole quasinormal modes and non-Hermitian spectral theory in AdS holography,"  
    "Quadrupole radiation and gravitational-wave response of black hole spacetimes via complex scaling method,"  
-   "Kerr black hole, quasinormal mode, and complex scaling method,"  
 
 1. I. Kanamori, O. Morikawa, Y. Nagai, Y. Tanizaki, A. Tomiya and H. Watanabe,  
    "Topological charge stability under gradient flow in $SU(3)$ lattice gauge theory,"  
@@ -156,7 +155,7 @@ lang: en
    [arXiv:27xx.xxxxx (hep-th)].  
 
 1. T. Hirose, S. Ogawa and O. Morikawa,  
-   "Does an exceptional point enhance or suppress the Sommerfeld effect?,"
+   "Does an exceptional point enhance or suppress the Sommerfeld effect?,"  
    [arXiv:27xx.xxxxx (hep-ph)].  
 
 1. O. Morikawa, S. Ogawa and T. Hirose,  
