@@ -241,6 +241,8 @@
   journal: Eur. Phys. J. C
   volume: XX
   pages: XX
+  doi: 10.1140/epjc/s10052-026-16666-0
+  doi_url: https://doi.org/10.1140/epjc/s10052-026-16666-0
 - id: Ogawa:2026veu
   type: publications
   kind: paper
