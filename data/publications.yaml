@@ -20,6 +20,25 @@
   volume: LATTICE2026
   pages: '305'
   doi_url: https://doi.org/10.22323/1.542.0305
+- id: publication-2026-exact-bosonized-phases-as-a-benchmark-for-the-lattice-eta-invariant-in-t
+  type: publications
+  kind: paper
+  status: preprint
+  authors:
+  - O. Morikawa
+  - S. Onoda
+  title: Exact bosonized phases as a benchmark for the lattice eta invariant in two dimensions
+  year: 2026
+  source: publication.tex
+  arxiv: '2612.03852'
+  arxiv_url: https://arxiv.org/abs/2612.03852
+  arxiv_date: 2026-12
+  arxiv_class: hep-lat
+  affiliation_period: RIKEN (iTHEMS)
+  affiliation_basis: arXiv:2612.03852
+  topics:
+  - lattice gauge theory
+  - lattice field theory
 - id: Watanabe:2026jmd
   type: publications
   kind: proceedings
