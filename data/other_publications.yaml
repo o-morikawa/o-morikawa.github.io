@@ -50,7 +50,7 @@
   - O. Morikawa
   - T. Hirose
   title_en: Quasinormal modes and continuum response of de Sitter black holes via complex scaling method
-  title_ja: null
+  title_ja: Quasinormal modes and continuum response of de Sitter black holes via complex scaling method
   year: 2026
   journal: Meeting Abstracts of the Physical Society of Japan
   volume: 81(2)
@@ -60,6 +60,17 @@
   - quasinormal modes
   - complex scaling method
   source: publication.tex
+  researchmap_refs:
+  - type: misc
+    id: '55224698'
+    url: https://researchmap.jp/o-morikawa/misc/55224698
+  researchmap_id: '55224698'
+  researchmap_type: misc
+  researchmap_url: https://researchmap.jp/o-morikawa/misc/55224698
+  researchmap_profile_url: https://researchmap.jp/o-morikawa
+  publication_name_ja: 日本物理学会講演概要集
+  publication_name_en: Meeting Abstracts of the Physical Society of Japan
+  starting_page: ROMBUNNO.14pG721-4
 - id: jps-abstract-2026-complex-scaling-approach-to-quasinormal-modes-of-schwarzschild-and-reiss
   type: publications
   kind: meeting_abstract
@@ -69,7 +80,7 @@
   - T. Hirose
   - O. Morikawa
   title_en: Complex scaling approach to quasinormal modes of Schwarzschild and Reissner-Nordstrom black holes
-  title_ja: null
+  title_ja: Complex scaling approach to quasinormal modes of Schwarzschild and Reissner-Nordstrom black holes
   year: 2026
   journal: Meeting Abstracts of the Physical Society of Japan
   volume: 81(2)
@@ -79,6 +90,17 @@
   - quasinormal modes
   - complex scaling method
   source: publication.tex
+  researchmap_refs:
+  - type: misc
+    id: '55224697'
+    url: https://researchmap.jp/o-morikawa/misc/55224697
+  researchmap_id: '55224697'
+  researchmap_type: misc
+  researchmap_url: https://researchmap.jp/o-morikawa/misc/55224697
+  researchmap_profile_url: https://researchmap.jp/o-morikawa
+  publication_name_ja: 日本物理学会講演概要集
+  publication_name_en: Meeting Abstracts of the Physical Society of Japan
+  starting_page: ROMBUNNO.14pG721-3
 - id: jps-abstract-2026-23ps1-9
   type: publications
   kind: meeting_abstract
@@ -87,7 +109,7 @@
   - O. Morikawa
   - S. Ogawa
   title_en: Complex Analytic Structure and Resurgence in the Radial Schrödinger Equation
-  title_ja: null
+  title_ja: 動径Schrödinger方程式における複素解析構造とリサージェンス
   year: 2026
   journal: Meeting Abstracts of the Physical Society of Japan
   volume: 81(1)
@@ -95,6 +117,17 @@
   topics:
   - theoretical physics
   source: publication.tex
+  researchmap_refs:
+  - type: misc
+    id: '55224691'
+    url: https://researchmap.jp/o-morikawa/misc/55224691
+  researchmap_id: '55224691'
+  researchmap_type: misc
+  researchmap_url: https://researchmap.jp/o-morikawa/misc/55224691
+  researchmap_profile_url: https://researchmap.jp/o-morikawa
+  publication_name_ja: 日本物理学会講演概要集
+  publication_name_en: Meeting Abstracts of the Physical Society of Japan
+  starting_page: ROMBUNNO.23pS1-9
 - id: jps-abstract-2026-23ps1-10
   type: publications
   kind: meeting_abstract
@@ -104,7 +137,7 @@
   - S. Ogawa
   - S. Onoda
   title_en: Geometric phase of exceptional point as quantum resonance in complex scaling method
-  title_ja: null
+  title_ja: 複素スケーリング法による量子共鳴としての例外点の幾何学的位相
   year: 2026
   journal: Meeting Abstracts of the Physical Society of Japan
   volume: 81(1)
@@ -114,6 +147,17 @@
   - exceptional points
   - complex scaling method
   source: publication.tex
+  researchmap_refs:
+  - type: misc
+    id: '55224692'
+    url: https://researchmap.jp/o-morikawa/misc/55224692
+  researchmap_id: '55224692'
+  researchmap_type: misc
+  researchmap_url: https://researchmap.jp/o-morikawa/misc/55224692
+  researchmap_profile_url: https://researchmap.jp/o-morikawa
+  publication_name_ja: 日本物理学会講演概要集
+  publication_name_en: Meeting Abstracts of the Physical Society of Japan
+  starting_page: ROMBUNNO.23pS1-10
 - id: editorial-2026-ijmpa-nonperturbative-methods-qft-preface
   type: publications
   kind: editorial

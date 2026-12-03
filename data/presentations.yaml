@@ -33,7 +33,7 @@
   - quantum resonance
   - theoretical physics
   source: presentation.tex
-- id: presentation-2026-11-24-center-twisted-gribov-spectra-and-confinement-problem
+- id: researchmap:presentations:55556512
   type: presentations
   kind: seminar
   role: self
@@ -50,6 +50,28 @@
   topics:
   - theoretical physics
   source: presentation.tex
+  researchmap_refs:
+  - type: presentations
+    id: '55556512'
+    url: https://researchmap.jp/o-morikawa/presentations/55556512
+  researchmap_id: '55556512'
+  researchmap_type: presentations
+  researchmap_url: https://researchmap.jp/o-morikawa/presentations/55556512
+  researchmap_profile_url: https://researchmap.jp/o-morikawa
+  legacy_ids:
+  - presentation-2026-11-24-center-twisted-gribov-spectra-and-confinement-problem
+  title_ja: Center-twisted Gribov spectra and confinement problem
+  event_ja: 近畿大学素粒子論セミナー
+  researchmap_event_en: Seminar at Theoretical Particle Physics Group in Kindai University
+  presenters_en:
+  - Okuto Morikawa
+  presenters_ja:
+  - 森川億人
+  researchmap_presentation_type: public_discourse
+  slides_file: kindai261127.pdf
+  slides_url: https://o-morikawa.github.io/slides/kindai261127.pdf
+  slides_repo_url: https://github.com/o-morikawa/o-morikawa.github.io/blob/main/slides/kindai261127.pdf
+  researchmap_attachment_url: https://researchmap.jp/o-morikawa/presentations/55556512/attachment_file.pdf
 - id: presentation-2026-11-20-resonances-spectral-theory-and-resurgent-structure
   type: presentations
   kind: talk
@@ -66,7 +88,7 @@
   - quantum resonance
   - theoretical physics
   source: presentation.tex
-- id: presentation-2026-11-24-center-twisted-gribov-spectra-and-the-question-of-confinemen
+- id: researchmap:presentations:55477975
   type: presentations
   kind: seminar
   role: self
@@ -83,7 +105,27 @@
   topics:
   - theoretical physics
   source: presentation.tex
-- id: presentation-2026-11-09-analytic-structure-of-quantum-resonances-via-exact-wkb-scatt
+  researchmap_refs:
+  - type: presentations
+    id: '55477975'
+    url: https://researchmap.jp/o-morikawa/presentations/55477975
+  researchmap_id: '55477975'
+  researchmap_type: presentations
+  researchmap_url: https://researchmap.jp/o-morikawa/presentations/55477975
+  researchmap_profile_url: https://researchmap.jp/o-morikawa
+  legacy_ids:
+  - presentation-2026-11-24-center-twisted-gribov-spectra-and-the-question-of-confinemen
+  title_ja: Center-Twisted Gribov Spectra and the Question of Confinement
+  event_ja: 九州大学素粒子論セミナー
+  researchmap_event_en: Seminar at Theoretical Particle Physics Group in Kyushu University
+  presenters_en:
+  - Okuto Morikawa
+  presenters_ja:
+  - 森川億人
+  languages:
+  - eng
+  researchmap_presentation_type: public_discourse
+- id: researchmap:presentations:55444532
   type: presentations
   kind: seminar
   role: self
@@ -103,7 +145,27 @@
   - scattering theory
   - exact WKB
   source: presentation.tex
-- id: presentation-2026-10-29-resonances-spectral-theory-and-resurgence-from-exact-wkb-ana
+  researchmap_refs:
+  - type: presentations
+    id: '55444532'
+    url: https://researchmap.jp/o-morikawa/presentations/55444532
+  researchmap_id: '55444532'
+  researchmap_type: presentations
+  researchmap_url: https://researchmap.jp/o-morikawa/presentations/55444532
+  researchmap_profile_url: https://researchmap.jp/o-morikawa
+  legacy_ids:
+  - presentation-2026-11-09-analytic-structure-of-quantum-resonances-via-exact-wkb-scatt
+  title_ja: Analytic structure of quantum resonances via exact WKB, scattering theory, and complex scaling
+  event_ja: 東京科学大学西田研セミナー
+  researchmap_event_en: Seminar at Nishida Group in Institute of Science Tokyo
+  presenters_en:
+  - Okuto Morikawa
+  presenters_ja:
+  - 森川億人
+  languages:
+  - eng
+  researchmap_presentation_type: public_discourse
+- id: researchmap:presentations:55367299
   type: presentations
   kind: talk
   role: self
@@ -121,6 +183,29 @@
   - quantum resonance
   - exact WKB
   source: presentation.tex
+  researchmap_refs:
+  - type: presentations
+    id: '55367299'
+    url: https://researchmap.jp/o-morikawa/presentations/55367299
+  researchmap_id: '55367299'
+  researchmap_type: presentations
+  researchmap_url: https://researchmap.jp/o-morikawa/presentations/55367299
+  researchmap_profile_url: https://researchmap.jp/o-morikawa
+  legacy_ids:
+  - presentation-2026-10-29-resonances-spectral-theory-and-resurgence-from-exact-wkb-ana
+  title_ja: Resonances, Spectral Theory, and Resurgence from Exact WKB Analysis
+  event_ja: 超局所解析と漸近解析における新たな発展
+  presenters_en:
+  - Okuto Morikawa
+  presenters_ja:
+  - 森川億人
+  languages:
+  - eng
+  researchmap_presentation_type: invited_oral_presentation
+  slides_file: rims261029.pdf
+  slides_url: https://o-morikawa.github.io/slides/rims261029.pdf
+  slides_repo_url: https://github.com/o-morikawa/o-morikawa.github.io/blob/main/slides/rims261029.pdf
+  researchmap_attachment_url: https://researchmap.jp/o-morikawa/presentations/55367299/attachment_file.pdf
 - id: presentation-2026-09-16-gradient-flow-actions-integerness-and-gluonic-fermionic-topo
   type: presentations
   kind: talk
