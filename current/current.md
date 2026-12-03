@@ -169,7 +169,8 @@ lang: en
 1. O. Morikawa and S. Onoda,  
    "Exact bosonized phases as a benchmark for the lattice $\eta$ invariant
 in two dimensions,"  
-   [arXiv:2612.03852 (hep-lat)](https://arxiv.org/abs/2612.03852).  
+   [arXiv:2612.03852 (hep-lat)](https://arxiv.org/abs/2612.03852),
+   [INSPIRE](https://inspirehep.net/literature/3237044).  
 
 1. O. Morikawa,  
    "The Changing Meaning of One-Loop Exactness in $\mathcal{N}=2$ Supersymmetric Yang–Mills Theory,"  

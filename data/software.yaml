@@ -53,6 +53,20 @@
     id: '53573347'
     url: https://researchmap.jp/o-morikawa/works/53573347
   researchmap_url: https://researchmap.jp/o-morikawa/works/53573347
+- id: software-2026-operadica
+  type: software
+  kind: repository
+  authors:
+  - O. Morikawa
+  title_en: Operadica
+  title_ja: null
+  year: 2026
+  source: publication.tex
+  topics:
+  - lattice gauge theory
+  - theoretical physics
+  description_en: Wolfram Language package for operads, E_n-monoidal categories, and cup / higher cup products on lattice cochains. A bottom layer for categorical symmetry & lattice gauge theory, with the axioms checked by tests
+  url: https://github.com/o-morikawa/Operadica
 - id: software-wind3d
   type: software
   kind: repository
