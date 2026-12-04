@@ -59,7 +59,7 @@
   authors:
   - O. Morikawa
   title_en: Operadica
-  title_ja: null
+  title_ja: 'Operadica: Wolfram Language package for operads, E_n-monoidal categories, and cup / higher cup products on lattice cochains. A bottom layer for categorical symmetry & lattice gauge theory, with the axioms checked by tests'
   year: 2026
   source: publication.tex
   topics:
@@ -67,6 +67,15 @@
   - theoretical physics
   description_en: Wolfram Language package for operads, E_n-monoidal categories, and cup / higher cup products on lattice cochains. A bottom layer for categorical symmetry & lattice gauge theory, with the axioms checked by tests
   url: https://github.com/o-morikawa/Operadica
+  researchmap_refs:
+  - type: works
+    id: '55593953'
+    url: https://researchmap.jp/o-morikawa/works/55593953
+  researchmap_id: '55593953'
+  researchmap_type: works
+  researchmap_url: https://researchmap.jp/o-morikawa/works/55593953
+  researchmap_profile_url: https://researchmap.jp/o-morikawa
+  researchmap_title_en: 'Operadica: Wolfram Language package for operads, E_n-monoidal categories, and cup / higher cup products on lattice cochains. A bottom layer for categorical symmetry & lattice gauge theory, with the axioms checked by tests'
 - id: software-wind3d
   type: software
   kind: repository

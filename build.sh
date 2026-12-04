@@ -40,6 +40,13 @@ fi
 # bibliographic data, Japanese/bilingual metadata, and slide links.  ResearchMap
 # unmatched records are added source-natively; local-only records are retained.
 "$PYTHON" scripts/import_bib.py sources/ref_om.bib -o data/publications.yaml --merge
+
+# Refresh the ResearchMap layer from the public API, so no manual export is
+# needed.  Offline, or with RM_FETCH=0, the bundled export is used unchanged.
+if [ "${RM_FETCH:-1}" != 0 ]; then
+  "$PYTHON" scripts/fetch_researchmap.py -o sources/rm_researchers.jsonl \
+    || echo "warning: ResearchMap not fetched; using the bundled sources/rm_researchers.jsonl" >&2
+fi
 "$PYTHON" scripts/merge_researchmap.py sources/rm_researchers.jsonl
 
 "$PYTHON" scripts/build.py

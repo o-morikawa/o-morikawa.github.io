@@ -44,7 +44,7 @@ The normal authoring workflow is therefore still LaTeX-first; external services 
 - `sources/publication.tex` - author-maintained publication/repository list.
 - `sources/presentation.tex` - author-maintained presentation list, including collaborator talks.
 - `sources/ref_om.bib` - INSPIRE-style BibTeX enrichment source.
-- `sources/rm_researchers.jsonl` - ResearchMap export for bilingual/structured enrichment.
+- `sources/rm_researchers.jsonl` - ResearchMap record for bilingual/structured enrichment, in the JSONL export format. `build.sh` refreshes it from the public ResearchMap API with `scripts/fetch_researchmap.py`; offline, or with `RM_FETCH=0`, the bundled copy is used.
 
 The canonical display fields use `*_en` and `*_ja`. English wording supplied by the author's TeX remains canonical where available. ResearchMap Japanese values populate `*_ja`; materially different ResearchMap English values are retained separately in `researchmap_*_en` rather than silently replacing the TeX wording.
 
@@ -64,6 +64,7 @@ cv.tex           -> non-destructive CV/profile upsert
 publication.tex  -> non-destructive publication/book/software upsert
 presentation.tex -> non-destructive presentation upsert
 ref_om.bib       -> bibliographic enrichment / INSPIRE-ID promotion
+ResearchMap API  -> sources/rm_researchers.jsonl (bundled copy kept if offline)
 ResearchMap      -> match: enrich; no match: add; never prune local-only data
 YAML             -> site/index.html -> index.html
 ```
@@ -77,6 +78,8 @@ python scripts/import_cv_tex.py sources/cv.tex --preamble sources/cv_om.tex
 python scripts/import_publications_tex.py sources/publication.tex --preamble sources/cv_om.tex
 python scripts/import_presentations_tex.py sources/presentation.tex --preamble sources/cv_om.tex
 python scripts/import_bib.py sources/ref_om.bib -o data/publications.yaml --merge
+python scripts/fetch_researchmap.py --compare   # API vs bundled copy, writes nothing
+python scripts/fetch_researchmap.py             # refresh sources/rm_researchers.jsonl
 python scripts/merge_researchmap.py sources/rm_researchers.jsonl
 python scripts/build.py
 ```
