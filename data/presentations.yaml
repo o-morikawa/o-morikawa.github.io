@@ -15,7 +15,7 @@
   topics:
   - theoretical physics
   source: presentation.tex
-- id: presentation-2026-11-30-quantum-resonance-as-a-global-connection-problem
+- id: researchmap:presentations:55627467
   type: presentations
   kind: talk
   role: self
@@ -33,6 +33,25 @@
   - quantum resonance
   - theoretical physics
   source: presentation.tex
+  researchmap_refs:
+  - type: presentations
+    id: '55627467'
+    url: https://researchmap.jp/o-morikawa/presentations/55627467
+  researchmap_id: '55627467'
+  researchmap_type: presentations
+  researchmap_url: https://researchmap.jp/o-morikawa/presentations/55627467
+  researchmap_profile_url: https://researchmap.jp/o-morikawa
+  legacy_ids:
+  - presentation-2026-11-30-quantum-resonance-as-a-global-connection-problem
+  title_ja: 量子共鳴をどう捉えるか ― 散乱理論の数理的発展
+  event_ja: 日本学術振興会育志賞受賞者交流会
+  presenters_en:
+  - Okuto Morikawa
+  presenters_ja:
+  - 森川億人
+  languages:
+  - jpn
+  researchmap_presentation_type: poster_presentation
 - id: researchmap:presentations:55556512
   type: presentations
   kind: seminar
@@ -72,7 +91,7 @@
   slides_url: https://o-morikawa.github.io/slides/kindai261127.pdf
   slides_repo_url: https://github.com/o-morikawa/o-morikawa.github.io/blob/main/slides/kindai261127.pdf
   researchmap_attachment_url: https://researchmap.jp/o-morikawa/presentations/55556512/attachment_file.pdf
-- id: presentation-2026-11-20-resonances-spectral-theory-and-resurgent-structure
+- id: researchmap:presentations:55627453
   type: presentations
   kind: talk
   role: self
@@ -88,6 +107,26 @@
   - quantum resonance
   - theoretical physics
   source: presentation.tex
+  researchmap_refs:
+  - type: presentations
+    id: '55627453'
+    url: https://researchmap.jp/o-morikawa/presentations/55627453
+  researchmap_id: '55627453'
+  researchmap_type: presentations
+  researchmap_url: https://researchmap.jp/o-morikawa/presentations/55627453
+  researchmap_profile_url: https://researchmap.jp/o-morikawa
+  legacy_ids:
+  - presentation-2026-11-20-resonances-spectral-theory-and-resurgent-structure
+  title_ja: Resonances, Spectral Theory, and Resurgent Structure
+  event_ja: 第30回異分野交流の夕べ
+  researchmap_event_en: The 30th Interdisciplinary Exchange Evening
+  presenters_en:
+  - Okuto Morikawa
+  presenters_ja:
+  - 森川億人
+  languages:
+  - eng
+  researchmap_presentation_type: poster_presentation
 - id: researchmap:presentations:55477975
   type: presentations
   kind: seminar
