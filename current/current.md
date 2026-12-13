@@ -162,13 +162,16 @@ lang: en
    "Numerical stability of black-hole response at exceptional points from Riesz contour moments,"  
    [arXiv:26xx.xxxxx (hep-th)].  
 
+1. O. Morikawa,  
+   "Resurgence of Itzykson--Zuber integrals beyond the unitary group: Stokes constants from Dunkl kernels,"  
+   [arXiv:2612.xxxxx (hep-th)].  
+
 1. S. Ogawa, T. Hirose and O. Morikawa,  
    "Kerr quasinormal modes and excitation factors from complex scaling,"  
-   [arXiv:26xx.xxxxx (hep-th)].  
+   [arXiv:2612.xxxxx (gr-qc)].  
 
 1. O. Morikawa and S. Onoda,  
-   "Exact bosonized phases as a benchmark for the lattice $\eta$ invariant
-in two dimensions,"  
+   "Exact bosonized phases as a benchmark for the lattice $\eta$ invariant in two dimensions,"  
    [arXiv:2612.03852 (hep-lat)](https://arxiv.org/abs/2612.03852),
    [INSPIRE](https://inspirehep.net/literature/3237044).  
 
@@ -380,7 +383,7 @@ in two dimensions,"
    2026年12月14日  
 
 1. 森川億人、  
-   「大域的接続問題としての量子共鳴」  
+   「量子共鳴をどう捉えるか ― 散乱理論の数理的発展」  
    日本学術振興会育志賞受賞者交流会、  
    JA共済ビル　カンファレンスホール、
    2026年11年30日  

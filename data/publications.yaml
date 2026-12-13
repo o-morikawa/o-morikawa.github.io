@@ -20,6 +20,44 @@
   volume: LATTICE2026
   pages: '305'
   doi_url: https://doi.org/10.22323/1.542.0305
+- id: publication-2026-resurgence-of-itzykson-zuber-integrals-beyond-the-unitary-group-stokes-c
+  type: publications
+  kind: paper
+  status: preprint
+  authors:
+  - O. Morikawa
+  title: 'Resurgence of Itzykson–Zuber integrals beyond the unitary group: Stokes constants from Dunkl kernels'
+  year: 2026
+  source: publication.tex
+  arxiv: 2612.yyyyy
+  arxiv_url: https://arxiv.org/abs/2612.yyyyy
+  arxiv_date: 2026-12
+  arxiv_class: hep-th
+  affiliation_period: RIKEN (iTHEMS)
+  affiliation_basis: arXiv:2612.yyyyy
+  topics:
+  - quantum field theory
+- id: publication-2026-kerr-quasinormal-modes-and-excitation-factors-from-complex-scaling
+  type: publications
+  kind: paper
+  status: preprint
+  authors:
+  - S. Ogawa
+  - T. Hirose
+  - O. Morikawa
+  title: Kerr quasinormal modes and excitation factors from complex scaling
+  year: 2026
+  source: publication.tex
+  arxiv: 2612.xxxxx
+  arxiv_url: https://arxiv.org/abs/2612.xxxxx
+  arxiv_date: 2026-12
+  arxiv_class: gr-qc
+  affiliation_period: RIKEN (iTHEMS)
+  affiliation_basis: arXiv:2612.xxxxx
+  topics:
+  - black holes
+  - quasinormal modes
+  - complex scaling method
 - id: Morikawa:2026jsr
   type: publications
   kind: paper
