@@ -26,7 +26,8 @@ lang: en
    [booklog](https://booklog.jp/users/o-morikawa)
 
 - [GitHub](https://github.com/o-morikawa),
-   [.github.io](https://github.com/o-morikawa/o-morikawa.github.io),
+   [.github.io](https://github.com/o-morikawa/o-morikawa.github.io),  
+   [SO(tH) OpenMemb Group](https://o-morikawa.github.io/SOtH-OpenMemb-Group/),
    [GoogleSites-Mirror](https://o-morikawa.github.io/google-sites-mirror/Home.html)
 
 - [ORCID](https://orcid.org/0000-0002-0044-4491),
