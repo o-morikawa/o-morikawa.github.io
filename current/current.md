@@ -164,11 +164,13 @@ lang: en
 
 1. O. Morikawa,  
    "Resurgence of Itzykson--Zuber integrals beyond the unitary group: Stokes constants from Dunkl kernels,"  
-   [arXiv:2612.xxxxx (hep-th)].  
+   [arXiv:2612.20536 (hep-th)](https://arxiv.org/abs/2612.20536),
+   [INSPIRE](https://inspirehep.net/literature/3242272).  
 
 1. S. Ogawa, T. Hirose and O. Morikawa,  
    "Kerr quasinormal modes and excitation factors from complex scaling,"  
-   [arXiv:2612.xxxxx (gr-qc)].  
+   [arXiv:2612.19689 (gr-qc)](https://arxiv.org/abs/2612.19689),
+   [INSPIRE](https://inspirehep.net/literature/3242401).  
 
 1. O. Morikawa and S. Onoda,  
    "Exact bosonized phases as a benchmark for the lattice $\eta$ invariant in two dimensions,"  
@@ -210,7 +212,8 @@ lang: en
 
 1. S. Ogawa, O. Morikawa and T. Hirose,  
    "Quasinormal modes and continuum response of de Sitter black holes via complex scaling method,"  
-   EPJC (2026)
+   EPJC (2026)  
+   [doi:10.1140/epjc/s10052-026-16666-0](https://doi.org/10.1140/epjc/s10052-026-16666-0)
    [arXiv:2605.03277 (hep-th)](https://arxiv.org/abs/2605.03277),
    [INSPIRE](https://inspirehep.net/literature/3152042).  
 

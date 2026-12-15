@@ -20,44 +20,41 @@
   volume: LATTICE2026
   pages: '305'
   doi_url: https://doi.org/10.22323/1.542.0305
-- id: publication-2026-resurgence-of-itzykson-zuber-integrals-beyond-the-unitary-group-stokes-c
+- id: Ogawa:2026cgq
   type: publications
   kind: paper
   status: preprint
   authors:
-  - O. Morikawa
-  title: 'Resurgence of Itzykson–Zuber integrals beyond the unitary group: Stokes constants from Dunkl kernels'
-  year: 2026
-  source: publication.tex
-  arxiv: 2612.yyyyy
-  arxiv_url: https://arxiv.org/abs/2612.yyyyy
-  arxiv_date: 2026-12
-  arxiv_class: hep-th
-  affiliation_period: RIKEN (iTHEMS)
-  affiliation_basis: arXiv:2612.yyyyy
-  topics:
-  - quantum field theory
-- id: publication-2026-kerr-quasinormal-modes-and-excitation-factors-from-complex-scaling
-  type: publications
-  kind: paper
-  status: preprint
-  authors:
-  - S. Ogawa
-  - T. Hirose
-  - O. Morikawa
+  - Shoya Ogawa
+  - Takuya Hirose
+  - Okuto Morikawa
   title: Kerr quasinormal modes and excitation factors from complex scaling
   year: 2026
   source: publication.tex
-  arxiv: 2612.xxxxx
-  arxiv_url: https://arxiv.org/abs/2612.xxxxx
+  arxiv: '2612.19689'
+  arxiv_url: https://arxiv.org/abs/2612.19689
   arxiv_date: 2026-12
   arxiv_class: gr-qc
   affiliation_period: RIKEN (iTHEMS)
-  affiliation_basis: arXiv:2612.xxxxx
+  affiliation_basis: arXiv:2612.19689
   topics:
   - black holes
   - quasinormal modes
   - complex scaling method
+  report_number: RIKEN-iTHEMS-Report-26
+  inspire_bibkey: Ogawa:2026cgq
+  inspire_url: https://inspirehep.net/literature?q=texkeys%3AOgawa%3A2026cgq
+  bibtex_source: sources/ref_om.bib
+  legacy_ids:
+  - publication-2026-kerr-quasinormal-modes-and-excitation-factors-from-complex-scaling
+  researchmap_refs:
+  - type: misc
+    id: '55670030'
+    url: https://researchmap.jp/o-morikawa/misc/55670030
+  researchmap_id: '55670030'
+  researchmap_type: misc
+  researchmap_url: https://researchmap.jp/o-morikawa/misc/55670030
+  researchmap_profile_url: https://researchmap.jp/o-morikawa
 - id: Morikawa:2026jsr
   type: publications
   kind: paper
@@ -93,6 +90,38 @@
   bibtex_source: sources/ref_om.bib
   legacy_ids:
   - publication-2026-exact-bosonized-phases-as-a-benchmark-for-the-lattice-eta-invariant-in-t
+- id: Morikawa:2026gro
+  type: publications
+  kind: paper
+  status: preprint
+  authors:
+  - Okuto Morikawa
+  title: 'Resurgence of Itzykson–Zuber integrals beyond the unitary group: Stokes constants from Dunkl kernels'
+  year: 2026
+  source: publication.tex
+  arxiv: '2612.20536'
+  arxiv_url: https://arxiv.org/abs/2612.20536
+  arxiv_date: 2026-12
+  arxiv_class: hep-th
+  affiliation_period: RIKEN (iTHEMS)
+  affiliation_basis: arXiv:2612.20536
+  topics:
+  - quantum field theory
+  title_bibtex: 'Resurgence of Itzykson--Zuber integrals beyond the unitary group: Stokes constants from Dunkl kernels'
+  report_number: RIKEN-iTHEMS-Report-26
+  inspire_bibkey: Morikawa:2026gro
+  inspire_url: https://inspirehep.net/literature?q=texkeys%3AMorikawa%3A2026gro
+  bibtex_source: sources/ref_om.bib
+  legacy_ids:
+  - publication-2026-resurgence-of-itzykson-zuber-integrals-beyond-the-unitary-group-stokes-c
+  researchmap_refs:
+  - type: misc
+    id: '55670029'
+    url: https://researchmap.jp/o-morikawa/misc/55670029
+  researchmap_id: '55670029'
+  researchmap_type: misc
+  researchmap_url: https://researchmap.jp/o-morikawa/misc/55670029
+  researchmap_profile_url: https://researchmap.jp/o-morikawa
 - id: Watanabe:2026jmd
   type: publications
   kind: proceedings
