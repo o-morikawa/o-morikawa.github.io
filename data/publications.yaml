@@ -446,6 +446,28 @@
   researchmap_url: https://researchmap.jp/o-morikawa/published_papers/52119934
   publication_name_ja: PoS
   researchmap_referee: true
+- id: Morikawa_Operadica_operads_E_n-monoidal_2026
+  type: publications
+  kind: paper
+  status: preprint
+  authors:
+  - Okuto Morikawa
+  title: 'Operadica: operads, E_n-monoidal categories and lattice cochains in the Wolfram Language'
+  year: 2026
+  source: publication.tex
+  topics:
+  - lattice gauge theory
+  - theoretical physics
+  title_bibtex: 'Operadica: operads, E\_n-monoidal categories and lattice cochains in the Wolfram Language'
+  affiliation_period: Unknown
+  affiliation_basis: no arXiv identifier
+  doi: 10.5281/zenodo.25563844
+  doi_url: https://doi.org/10.5281/zenodo.25563844
+  inspire_bibkey: Morikawa_Operadica_operads_E_n-monoidal_2026
+  inspire_url: https://inspirehep.net/literature?q=texkeys%3AMorikawa_Operadica_operads_E_n-monoidal_2026
+  bibtex_source: sources/ref_om.bib
+  legacy_ids:
+  - publication-undated-operadica-operads-e-n-monoidal-categories-and-lattice-cochains-in-the-wo
 - id: Morikawa:2026mzj
   type: publications
   kind: paper

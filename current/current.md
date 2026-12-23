@@ -164,6 +164,10 @@ lang: en
    [arXiv:26xx.xxxxx (hep-th)].  
 
 1. O. Morikawa,  
+   "Operadica: operads, $E_n$-monoidal categories and lattice cochains in the Wolfram Language,"  
+   [Zenodo](https://doi.org/10.5281/zenodo.25563844).  
+
+1. O. Morikawa,  
    "Resurgence of Itzykson--Zuber integrals beyond the unitary group: Stokes constants from Dunkl kernels,"  
    [arXiv:2612.20536 (hep-th)](https://arxiv.org/abs/2612.20536),
    [INSPIRE](https://inspirehep.net/literature/3242272).  
