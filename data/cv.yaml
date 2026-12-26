@@ -1,3 +1,10 @@
+- id: cv-career-2026-04-program-specific-junior-associate-professor-the-hakubi-center-fo
+  type: cv
+  kind: career
+  title_en: Program-Specific Junior Associate Professor
+  start_date: 2027-04
+  source: cv.tex
+  organization_en: The Hakubi Center for Advanced Research, Kyoto University
 - id: cv-activity-2026-11-review-mathematical-reviews-mathscinet-of-t-tlas-on-the-preserva
   type: cv
   kind: activity
@@ -652,6 +659,7 @@
     url: https://researchmap.jp/o-morikawa/research_experience/53852410
   researchmap_url: https://researchmap.jp/o-morikawa/research_experience/53852410
   researchmap_organization_en: Faculty of Engineering Takushoku University
+  end_date: 2027-03
 - id: cv-career-2025-ithems-special-postdoc
   type: cv
   kind: career
@@ -673,6 +681,7 @@
     id: '49641738'
     url: https://researchmap.jp/o-morikawa/research_experience/49641738
   researchmap_url: https://researchmap.jp/o-morikawa/research_experience/49641738
+  end_date: 2027-03
 - id: cv-organizer-qft-2025
   type: cv
   kind: organizer
