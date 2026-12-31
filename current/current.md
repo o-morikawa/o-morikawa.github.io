@@ -167,7 +167,7 @@ lang: en
 1. O. Morikawa, T. Hirose and S. Ogawa,  
    "Stable computation of black-hole ringdown across exceptional points with the Riesz projector,"  
    [arXiv:2612.47718 (gr-qc)](https://arxiv.org/abs/2612.47718),
-   [INSPIRE].  
+   [INSPIRE](https://inspirehep.net/literature/3249392).  
 
 1. O. Morikawa,  
    "Operadica: operads, $E_n$-monoidal categories and lattice cochains in the Wolfram Language,"  
