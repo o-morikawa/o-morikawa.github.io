@@ -41,9 +41,10 @@ fi
 # unmatched records are added source-natively; local-only records are retained.
 "$PYTHON" scripts/import_bib.py sources/ref_om.bib -o data/publications.yaml --merge
 
-# Refresh the ResearchMap layer from the public API, so no manual export is
-# needed.  Offline, or with RM_FETCH=0, the bundled export is used unchanged.
-if [ "${RM_FETCH:-1}" != 0 ]; then
+# The ResearchMap layer is the JSONL file exported by hand from ResearchMap.
+# Since 2026-12-21 the ResearchMap API accepts only registered IP addresses, so
+# it is not used by default.  From a registered address, RM_FETCH=1 fetches it.
+if [ "${RM_FETCH:-0}" = 1 ]; then
   "$PYTHON" scripts/fetch_researchmap.py -o sources/rm_researchers.jsonl \
     || echo "warning: ResearchMap not fetched; using the bundled sources/rm_researchers.jsonl" >&2
 fi
@@ -51,3 +52,11 @@ fi
 
 "$PYTHON" scripts/build.py
 cp site/index.html index.html
+
+# Show how old the ResearchMap data are, since they are updated only by hand.
+"$PYTHON" - sources/rm_researchers.jsonl <<'PY'
+import datetime, os, sys
+day = datetime.date.fromtimestamp(os.path.getmtime(sys.argv[1]))
+age = (datetime.date.today() - day).days
+print(f"ResearchMap data: {day} ({age} days old); to update, export the JSONL from ResearchMap to {sys.argv[1]}")
+PY

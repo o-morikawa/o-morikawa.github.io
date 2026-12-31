@@ -44,7 +44,7 @@ The normal authoring workflow is therefore still LaTeX-first; external services 
 - `sources/publication.tex` - author-maintained publication/repository list.
 - `sources/presentation.tex` - author-maintained presentation list, including collaborator talks.
 - `sources/ref_om.bib` - INSPIRE-style BibTeX enrichment source.
-- `sources/rm_researchers.jsonl` - ResearchMap record for bilingual/structured enrichment, in the JSONL export format. `build.sh` refreshes it from the public ResearchMap API with `scripts/fetch_researchmap.py`; offline, or with `RM_FETCH=0`, the bundled copy is used.
+- `sources/rm_researchers.jsonl` - ResearchMap record for bilingual/structured enrichment, in the JSONL export format. It is updated by hand; see "Updating the ResearchMap data" below.
 
 The canonical display fields use `*_en` and `*_ja`. English wording supplied by the author's TeX remains canonical where available. ResearchMap Japanese values populate `*_ja`; materially different ResearchMap English values are retained separately in `researchmap_*_en` rather than silently replacing the TeX wording.
 
@@ -64,7 +64,6 @@ cv.tex           -> non-destructive CV/profile upsert
 publication.tex  -> non-destructive publication/book/software upsert
 presentation.tex -> non-destructive presentation upsert
 ref_om.bib       -> bibliographic enrichment / INSPIRE-ID promotion
-ResearchMap API  -> sources/rm_researchers.jsonl (bundled copy kept if offline)
 ResearchMap      -> match: enrich; no match: add; never prune local-only data
 YAML             -> site/index.html -> index.html
 ```
@@ -78,13 +77,19 @@ python scripts/import_cv_tex.py sources/cv.tex --preamble sources/cv_om.tex
 python scripts/import_publications_tex.py sources/publication.tex --preamble sources/cv_om.tex
 python scripts/import_presentations_tex.py sources/presentation.tex --preamble sources/cv_om.tex
 python scripts/import_bib.py sources/ref_om.bib -o data/publications.yaml --merge
-python scripts/fetch_researchmap.py --compare   # API vs bundled copy, writes nothing
-python scripts/fetch_researchmap.py             # refresh sources/rm_researchers.jsonl
 python scripts/merge_researchmap.py sources/rm_researchers.jsonl
 python scripts/build.py
 ```
 
 There is intentionally no automatic prune step. Absence from a source is not evidence that a record should be deleted. Explicit deletion remains a deliberate edit to the canonical YAML.
+
+### Updating the ResearchMap data
+
+1. Log in to ResearchMap and export the whole record in the JSONL format.
+2. Save it as `sources/rm_researchers.jsonl`, replacing the old file.
+3. Run `./build.sh`. The last line of the output shows the date of the file in use.
+
+`scripts/fetch_researchmap.py` can fetch the same data from the ResearchMap API, but since 2026-12-21 the API [accepts only the IP addresses registered in an application to JST](https://researchmap.jp/blogs/blog_entries/view/515443/aa49a13e16adbab0824b2b779a4f5ac0?frame_id=1028063). `build.sh` therefore does not use it by default. From a registered address, run `RM_FETCH=1 ./build.sh`.
 
 ## ResearchMap upsert
 
