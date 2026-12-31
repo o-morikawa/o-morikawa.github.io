@@ -15,6 +15,8 @@
   topics:
   - lattice gauge theory
   - topology
+  - gradient flow
+  - index theorem
   doi: 10.22323/1.542.0305
   journal: Proc. Sci.
   volume: LATTICE2026
@@ -41,6 +43,8 @@
   - black holes
   - quasinormal modes
   - complex scaling method
+  - Kerr black holes
+  - excitation factors
   report_number: RIKEN-iTHEMS-Report-26
   inspire_bibkey: Ogawa:2026cgq
   inspire_url: https://inspirehep.net/literature?q=texkeys%3AOgawa%3A2026cgq
@@ -74,6 +78,9 @@
   topics:
   - lattice gauge theory
   - lattice field theory
+  - chiral gauge theory
+  - bosonization
+  - eta invariant
   researchmap_refs:
   - type: misc
     id: '55593343'
@@ -107,6 +114,9 @@
   affiliation_basis: arXiv:2612.20536
   topics:
   - quantum field theory
+  - resurgence
+  - Stokes phenomenon
+  - matrix integrals
   title_bibtex: 'Resurgence of Itzykson--Zuber integrals beyond the unitary group: Stokes constants from Dunkl kernels'
   report_number: RIKEN-iTHEMS-Report-26
   inspire_bibkey: Morikawa:2026gro
@@ -143,6 +153,8 @@
   - black holes
   - quasinormal modes
   - exceptional points
+  - complex scaling method
+  - spectral theory
   report_number: RIKEN-iTHEMS-Report-26
   inspire_bibkey: Morikawa:2026bwi
   inspire_url: https://inspirehep.net/literature?q=texkeys%3AMorikawa%3A2026bwi
@@ -175,6 +187,8 @@
   - lattice gauge theory
   - confinement
   - lattice field theory
+  - θ angle
+  - '''t Hooft loop'
   doi: 10.22323/1.542.0217
   journal: PoS
   volume: LATTICE2026
@@ -227,6 +241,7 @@
   - center vortex
   - Gribov problem
   - higher form symmetry
+  - confinement
   source: publication.tex
   bibtex_source: sources/ref_om.bib
   researchmap_refs:
@@ -259,6 +274,7 @@
   - quasinormal modes
   - nuclear reactions
   - quantum resonance
+  - history of physics
   source: publication.tex
   bibtex_source: sources/ref_om.bib
   researchmap_refs:
@@ -294,6 +310,7 @@
   - quasinormal modes
   - exceptional points
   - scattering theory
+  - complex scaling method
   source: publication.tex
   bibtex_source: sources/ref_om.bib
   researchmap_refs:
@@ -331,6 +348,8 @@
   - lattice gauge theory
   - confinement
   - lattice field theory
+  - θ angle
+  - '''t Hooft loop'
   source: publication.tex
   bibtex_source: sources/ref_om.bib
   researchmap_refs:
@@ -376,6 +395,8 @@
   - black holes
   - quasinormal modes
   - complex scaling method
+  - de Sitter spacetime
+  - continuum level density
   source: publication.tex
   bibtex_source: sources/ref_om.bib
   researchmap_refs:
@@ -424,6 +445,7 @@
   - black holes
   - quasinormal modes
   - complex scaling method
+  - non-Hermitian physics
   researchmap_id: '53446645'
   researchmap_type: published_papers
   researchmap_profile_url: https://researchmap.jp/o-morikawa
@@ -467,6 +489,9 @@
   topics:
   - confinement
   - lattice field theory
+  - lattice gauge theory
+  - '''t Hooft flux'
+  - Monte Carlo simulation
   researchmap_id: '52119934'
   researchmap_type: published_papers
   researchmap_profile_url: https://researchmap.jp/o-morikawa
@@ -492,7 +517,10 @@
   source: publication.tex
   topics:
   - lattice gauge theory
-  - theoretical physics
+  - generalized symmetry
+  - operads
+  - higher cup products
+  - Mathematica
   title_bibtex: 'Operadica: operads, E\_n-monoidal categories and lattice cochains in the Wolfram Language'
   affiliation_period: Unknown
   affiliation_basis: no arXiv identifier
@@ -524,7 +552,9 @@
   inspire_url: https://inspirehep.net/literature?q=texkeys%3AMorikawa%3A2026mzj
   topics:
   - quantum resonance
-  - theoretical physics
+  - exact WKB
+  - scattering theory
+  - spectral theory
   bibtex_source: sources/ref_om.bib
 - id: '3213525'
   type: publications
@@ -536,8 +566,11 @@
   year: 2026
   source: publication.tex
   topics:
-  - lattice gauge theory
   - supersymmetry
+  - gauge theory
+  - non-renormalization theorem
+  - Seiberg–Witten theory
+  - history of physics
   title_bibtex: The Changing Meaning of One-Loop Exactness in $\mathcal{N}=2$ Supersymmetric Yang--Mills Theory
   affiliation_period: Unknown
   affiliation_basis: no arXiv identifier
@@ -569,13 +602,14 @@
   title: A physical connection criterion for reaction-coordinate reduction in quantum-field tunneling
   year: 2026
   affiliation_period: Unknown
-  title_bibtex: The Changing Meaning of One-Loop Exactness in $\mathcal{N}=2$ Supersymmetric Yang--Mills Theory
   report_number: RIKEN-iTHEMS-Report-26
   source: publication.tex
   topics:
-  - theoretical physics
-  - lattice gauge theory
-  - supersymmetry
+  - quantum field theory
+  - quantum tunneling
+  - false vacuum decay
+  - exact WKB
+  - connection formula
   affiliation_basis: no arXiv identifier
   inspire_bibkey: '3210307'
   inspire_url: https://inspirehep.net/literature/3210307
@@ -626,6 +660,8 @@
   - quantum resonance
   - exceptional points
   - quantum mechanics
+  - complex scaling method
+  - geometric phase
   researchmap_id: '51968043'
   researchmap_type: published_papers
   researchmap_profile_url: https://researchmap.jp/o-morikawa
@@ -665,8 +701,9 @@
   inspire_url: https://inspirehep.net/literature?q=texkeys%3AMorikawa%3A2025ezl
   topics:
   - exact WKB
-  - quantum resonance
   - quantum mechanics
+  - resurgence
+  - connection formula
   researchmap_id: '51469253'
   researchmap_type: published_papers
   researchmap_profile_url: https://researchmap.jp/o-morikawa
@@ -709,6 +746,7 @@
   - eigenstate thermalization hypothesis
   - quantum many-body theory
   - projective symmetry
+  - anomalies
   researchmap_id: '51050316'
   researchmap_type: published_papers
   researchmap_profile_url: https://researchmap.jp/o-morikawa
@@ -751,6 +789,8 @@
   - quantum resonance
   - exact WKB
   - quantum mechanics
+  - complex scaling method
+  - scattering theory
   researchmap_id: '50855272'
   researchmap_type: published_papers
   researchmap_profile_url: https://researchmap.jp/o-morikawa
@@ -793,6 +833,7 @@
   - exact WKB
   - rigged Hilbert space
   - spectral theory
+  - complex scaling method
   researchmap_id: '50077347'
   researchmap_type: published_papers
   researchmap_profile_url: https://researchmap.jp/o-morikawa
@@ -835,6 +876,7 @@
   - quantum resonance
   - exact WKB
   - quantum mechanics
+  - nonperturbative methods
   researchmap_id: '49541684'
   researchmap_type: published_papers
   researchmap_profile_url: https://researchmap.jp/o-morikawa
@@ -876,6 +918,9 @@
   topics:
   - confinement
   - lattice field theory
+  - lattice gauge theory
+  - '''t Hooft flux'
+  - Monte Carlo simulation
   researchmap_id: '48921358'
   researchmap_type: published_papers
   researchmap_profile_url: https://researchmap.jp/o-morikawa
@@ -919,6 +964,7 @@
   - chiral gauge theory
   - bosonization
   - lattice field theory
+  - excision method
   researchmap_id: '49064987'
   researchmap_type: published_papers
   researchmap_profile_url: https://researchmap.jp/o-morikawa
@@ -961,6 +1007,7 @@
   - generalized symmetry
   - topology
   - lattice field theory
+  - Monte Carlo simulation
   researchmap_id: '48985225'
   researchmap_type: published_papers
   researchmap_profile_url: https://researchmap.jp/o-morikawa
@@ -1004,6 +1051,9 @@
   topics:
   - lattice gauge theory
   - lattice field theory
+  - Monte Carlo simulation
+  - '''t Hooft flux'
+  - topological freezing
   researchmap_id: '48860673'
   researchmap_type: published_papers
   researchmap_profile_url: https://researchmap.jp/o-morikawa
@@ -1037,9 +1087,10 @@
   inspire_bibkey: Morikawa:2024ucd
   inspire_url: https://inspirehep.net/literature?q=texkeys%3AMorikawa%3A2024ucd
   topics:
-  - lattice gauge theory
   - topology
   - lattice field theory
+  - winding number
+  - gradient flow
   source: publication.tex
   bibtex_source: sources/ref_om.bib
   researchmap_refs:
@@ -1077,10 +1128,11 @@
   inspire_bibkey: Morikawa:2024nrp
   inspire_url: https://inspirehep.net/literature?q=texkeys%3AMorikawa%3A2024nrp
   topics:
-  - lattice gauge theory
+  - lattice field theory
   - gradient flow
   - renormalization group
-  - lattice field theory
+  - O(N) sigma model
+  - infrared fixed point
   researchmap_id: '48301049'
   researchmap_type: published_papers
   researchmap_profile_url: https://researchmap.jp/o-morikawa
@@ -1126,6 +1178,7 @@
   - chiral gauge theory
   - bosonization
   - lattice field theory
+  - excision method
   researchmap_id: '45747194'
   researchmap_type: published_papers
   researchmap_profile_url: https://researchmap.jp/o-morikawa
@@ -1168,6 +1221,8 @@
   - lattice gauge theory
   - generalized symmetry
   - lattice field theory
+  - non-invertible symmetry
+  - axial anomaly
   researchmap_id: '44384111'
   researchmap_type: published_papers
   researchmap_profile_url: https://researchmap.jp/o-morikawa
@@ -1210,9 +1265,9 @@
   topics:
   - lattice gauge theory
   - generalized symmetry
-  - confinement
   - anomalies
   - lattice field theory
+  - θ angle
   researchmap_id: '44382663'
   researchmap_type: published_papers
   researchmap_profile_url: https://researchmap.jp/o-morikawa
@@ -1244,6 +1299,8 @@
   topics:
   - lattice gauge theory
   - generalized symmetry
+  - higher-group symmetry
+  - instantons
   researchmap_id: '44422449'
   researchmap_type: published_papers
   researchmap_profile_url: https://researchmap.jp/o-morikawa
@@ -1285,6 +1342,8 @@
   - lattice gauge theory
   - generalized symmetry
   - lattice field theory
+  - higher-group symmetry
+  - instantons
   researchmap_id: '43666587'
   researchmap_type: published_papers
   researchmap_profile_url: https://researchmap.jp/o-morikawa
@@ -1325,6 +1384,8 @@
   topics:
   - lattice gauge theory
   - generalized symmetry
+  - topology
+  - '''t Hooft flux'
   researchmap_id: '42127688'
   researchmap_type: published_papers
   researchmap_profile_url: https://researchmap.jp/o-morikawa
@@ -1368,6 +1429,8 @@
   - lattice gauge theory
   - generalized symmetry
   - lattice field theory
+  - excision method
+  - anomalies
   researchmap_id: '42175505'
   researchmap_type: published_papers
   researchmap_profile_url: https://researchmap.jp/o-morikawa
@@ -1411,6 +1474,7 @@
   - generalized symmetry
   - topology
   - lattice field theory
+  - anomalies
   researchmap_id: '41792537'
   researchmap_type: published_papers
   researchmap_profile_url: https://researchmap.jp/o-morikawa
@@ -1454,6 +1518,8 @@
   topics:
   - lattice gauge theory
   - generalized symmetry
+  - higher-group symmetry
+  - instantons
   researchmap_id: '41569106'
   researchmap_type: published_papers
   researchmap_profile_url: https://researchmap.jp/o-morikawa
@@ -1491,10 +1557,10 @@
   inspire_bibkey: Morikawa:2022liz
   inspire_url: https://inspirehep.net/literature?q=texkeys%3AMorikawa%3A2022liz
   topics:
-  - lattice gauge theory
   - anomalies
   - gauge theory
   - anomaly matching
+  - chiral symmetry breaking
   researchmap_id: '40561220'
   researchmap_type: published_papers
   researchmap_profile_url: https://researchmap.jp/o-morikawa
@@ -1534,6 +1600,9 @@
   topics:
   - lattice gauge theory
   - topology
+  - generalized symmetry
+  - '''t Hooft flux'
+  - anomalies
   researchmap_id: '41434852'
   researchmap_type: published_papers
   researchmap_profile_url: https://researchmap.jp/o-morikawa
@@ -1563,6 +1632,8 @@
   - Landau–Ginzburg model
   - supersymmetry
   - conformal field theory
+  - lattice field theory
+  - numerical simulation
   researchmap_id: '32980962'
   researchmap_type: published_papers
   researchmap_profile_url: https://researchmap.jp/o-morikawa
@@ -1613,6 +1684,8 @@
   - renormalons
   - resurgence
   - compactified field theory
+  - QCD(adj.)
+  - twisted boundary conditions
   researchmap_id: '27324421'
   researchmap_type: published_papers
   researchmap_profile_url: https://researchmap.jp/o-morikawa
@@ -1651,6 +1724,8 @@
   topics:
   - resurgence
   - semiclassical field theory
+  - compactified field theory
+  - renormalons
   researchmap_id: '28038510'
   researchmap_type: published_papers
   researchmap_profile_url: https://researchmap.jp/o-morikawa
@@ -1692,6 +1767,9 @@
   topics:
   - compactified field theory
   - supersymmetry
+  - ℂP^(N−1) model
+  - large N expansion
+  - resurgence
   researchmap_id: '27686322'
   researchmap_type: published_papers
   researchmap_profile_url: https://researchmap.jp/o-morikawa
@@ -1735,6 +1813,8 @@
   - renormalons
   - resurgence
   - compactified field theory
+  - large N expansion
+  - twisted boundary conditions
   researchmap_id: '26018455'
   researchmap_type: published_papers
   researchmap_profile_url: https://researchmap.jp/o-morikawa
@@ -1778,6 +1858,8 @@
   - renormalons
   - resurgence
   - compactified field theory
+  - QCD(adj.)
+  - large N expansion
   researchmap_id: '26018454'
   researchmap_type: published_papers
   researchmap_profile_url: https://researchmap.jp/o-morikawa
@@ -1818,6 +1900,7 @@
   - supersymmetry
   - conformal field theory
   - lattice field theory
+  - numerical simulation
   researchmap_id: '26018521'
   researchmap_type: published_papers
   researchmap_profile_url: https://researchmap.jp/o-morikawa
@@ -1864,6 +1947,7 @@
   - resurgence
   - compactified field theory
   - supersymmetry
+  - ℂP^(N−1) model
   researchmap_id: '26018453'
   researchmap_type: published_papers
   researchmap_profile_url: https://researchmap.jp/o-morikawa
@@ -1905,6 +1989,7 @@
   - supersymmetry
   - conformal field theory
   - lattice field theory
+  - numerical simulation
   researchmap_id: '26018452'
   researchmap_type: published_papers
   researchmap_profile_url: https://researchmap.jp/o-morikawa
@@ -1945,6 +2030,7 @@
   - supersymmetry
   - conformal field theory
   - lattice field theory
+  - numerical simulation
   researchmap_id: '26018451'
   researchmap_type: published_papers
   researchmap_profile_url: https://researchmap.jp/o-morikawa
@@ -1988,6 +2074,7 @@
   - gradient flow
   - supersymmetry
   - lattice field theory
+  - supercurrent
   researchmap_id: '26018450'
   researchmap_type: published_papers
   researchmap_profile_url: https://researchmap.jp/o-morikawa
@@ -2030,6 +2117,7 @@
   - supersymmetry
   - conformal field theory
   - lattice field theory
+  - numerical simulation
   researchmap_id: '26018449'
   researchmap_type: published_papers
   researchmap_profile_url: https://researchmap.jp/o-morikawa
@@ -2070,6 +2158,8 @@
   topics:
   - anomalies
   - gradient flow
+  - axial anomaly
+  - energy–momentum tensor
   researchmap_id: '26018448'
   researchmap_type: published_papers
   researchmap_profile_url: https://researchmap.jp/o-morikawa
@@ -2106,6 +2196,8 @@
   - gradient flow
   - renormalization group
   - Wilsonian renormalization group
+  - O(N) sigma model
+  - infrared fixed point
   researchmap_id: '36298730'
   researchmap_type: published_papers
   researchmap_profile_url: https://researchmap.jp/o-morikawa
@@ -2151,6 +2243,8 @@
   - gradient flow
   - renormalization group
   - Wilsonian renormalization group
+  - O(N) sigma model
+  - infrared fixed point
   researchmap_id: '26018445'
   researchmap_type: published_papers
   researchmap_profile_url: https://researchmap.jp/o-morikawa
@@ -2177,6 +2271,8 @@
   - Landau–Ginzburg model
   - supersymmetry
   - conformal field theory
+  - lattice field theory
+  - numerical simulation
   title_ja: 2次元超対称Landau-Ginzburg模型における低エネルギー臨界現象の数値的研究
   url: https://o-morikawa.github.io/masterthesis_template/
 - id: Makino:2017quz
@@ -2207,6 +2303,8 @@
   topics:
   - chiral gauge theory
   - lattice field theory
+  - overlap fermions
+  - gradient flow
   researchmap_id: '26018520'
   researchmap_type: published_papers
   researchmap_profile_url: https://researchmap.jp/o-morikawa
@@ -2248,6 +2346,8 @@
   topics:
   - chiral gauge theory
   - lattice field theory
+  - overlap fermions
+  - gradient flow
   researchmap_id: '26018447'
   researchmap_type: published_papers
   researchmap_profile_url: https://researchmap.jp/o-morikawa
@@ -2288,6 +2388,7 @@
   - anomalies
   - chiral gauge theory
   - lattice field theory
+  - overlap fermions
   researchmap_id: '26018446'
   researchmap_type: published_papers
   researchmap_profile_url: https://researchmap.jp/o-morikawa

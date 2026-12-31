@@ -13,7 +13,8 @@
   year: 2026
   affiliation_period: RIKEN (iTHEMS)
   topics:
-  - theoretical physics
+  - Mathematica
+  - symbolic computation
   source: presentation.tex
   researchmap_refs:
   - type: presentations
@@ -50,7 +51,9 @@
   affiliation_period: RIKEN (iTHEMS)
   topics:
   - quantum resonance
-  - theoretical physics
+  - exact WKB
+  - scattering theory
+  - spectral theory
   source: presentation.tex
   researchmap_refs:
   - type: presentations
@@ -86,7 +89,10 @@
   year: 2026
   affiliation_period: RIKEN (iTHEMS)
   topics:
-  - theoretical physics
+  - confinement
+  - Gribov problem
+  - center vortex
+  - higher form symmetry
   source: presentation.tex
   researchmap_refs:
   - type: presentations
@@ -124,7 +130,9 @@
   affiliation_period: RIKEN (iTHEMS)
   topics:
   - quantum resonance
-  - theoretical physics
+  - spectral theory
+  - resurgence
+  - exact WKB
   source: presentation.tex
   researchmap_refs:
   - type: presentations
@@ -161,7 +169,10 @@
   year: 2026
   affiliation_period: RIKEN (iTHEMS)
   topics:
-  - theoretical physics
+  - confinement
+  - Gribov problem
+  - center vortex
+  - higher form symmetry
   source: presentation.tex
   researchmap_refs:
   - type: presentations
@@ -239,6 +250,8 @@
   affiliation_period: RIKEN (iTHEMS)
   topics:
   - quantum resonance
+  - spectral theory
+  - resurgence
   - exact WKB
   source: presentation.tex
   researchmap_refs:
@@ -283,6 +296,8 @@
   topics:
   - lattice gauge theory
   - topology
+  - gradient flow
+  - index theorem
   source: presentation.tex
   legacy_ids:
   - presentation-2026-09-14-gradient-flow-actions-integerness-and-gluonic-fermionic-topo
@@ -307,6 +322,7 @@
   - black holes
   - quasinormal modes
   - complex scaling method
+  - non-Hermitian physics
   source: presentation.tex
   researchmap_id: '54946770'
   researchmap_type: presentations
@@ -352,6 +368,8 @@
   - black holes
   - quasinormal modes
   - complex scaling method
+  - de Sitter spacetime
+  - continuum level density
   source: presentation.tex
 - id: researchmap:presentations:54670934
   type: presentations
@@ -373,6 +391,7 @@
   - black holes
   - quasinormal modes
   - complex scaling method
+  - continuum level density
   source: presentation.tex
   researchmap_id: '54670934'
   researchmap_type: presentations
@@ -413,6 +432,9 @@
   topics:
   - lattice gauge theory
   - confinement
+  - lattice field theory
+  - θ angle
+  - '''t Hooft loop'
   source: presentation.tex
   researchmap_id: '54511473'
   researchmap_type: presentations
@@ -465,6 +487,8 @@
   topics:
   - lattice gauge theory
   - topology
+  - gradient flow
+  - index theorem
   source: presentation.tex
 - id: researchmap:presentations:54433010
   type: presentations
@@ -483,7 +507,10 @@
   year: 2026
   affiliation_period: RIKEN (iTHEMS)
   topics:
-  - theoretical physics
+  - non-Hermitian physics
+  - quantum resonance
+  - complex scaling method
+  - resurgence
   source: presentation.tex
   researchmap_id: '54433010'
   researchmap_type: presentations
@@ -524,6 +551,8 @@
   - lattice gauge theory
   - chiral gauge theory
   - bosonization
+  - lattice field theory
+  - excision method
   source: presentation.tex
   researchmap_id: '54312459'
   researchmap_type: presentations
@@ -566,6 +595,8 @@
   topics:
   - lattice gauge theory
   - confinement
+  - '''t Hooft loop'
+  - Monte Carlo simulation
   source: presentation.tex
 - id: researchmap:presentations:53028761
   type: presentations
@@ -587,6 +618,8 @@
   - quantum resonance
   - exceptional points
   - complex scaling method
+  - geometric phase
+  - non-Hermitian physics
   source: presentation.tex
   researchmap_id: '53028761'
   researchmap_type: presentations
@@ -628,7 +661,10 @@
   year: 2026
   affiliation_period: RIKEN (iTHEMS)
   topics:
-  - theoretical physics
+  - exact WKB
+  - resurgence
+  - quantum mechanics
+  - connection formula
   source: presentation.tex
   researchmap_id: '53028747'
   researchmap_type: presentations
@@ -668,7 +704,7 @@
   year: 2026
   affiliation_period: RIKEN (iTHEMS)
   topics:
-  - lattice gauge theory
+  - gauge theory
   - renormalons
   - resurgence
   - semiclassical field theory
@@ -706,8 +742,10 @@
   year: 2026
   affiliation_period: RIKEN (iTHEMS)
   topics:
+  - non-Hermitian physics
   - quantum resonance
   - complex scaling method
+  - resurgence
   source: presentation.tex
   researchmap_id: '52079555'
   researchmap_type: presentations
@@ -749,6 +787,7 @@
   - quantum resonance
   - scattering theory
   - exact WKB
+  - complex scaling method
   source: presentation.tex
   researchmap_id: '51870559'
   researchmap_type: presentations
@@ -789,7 +828,9 @@
   affiliation_period: RIKEN (iTHEMS)
   topics:
   - quantum resonance
-  - theoretical physics
+  - exact WKB
+  - complex scaling method
+  - scattering theory
   source: presentation.tex
   url: https://www.youtube.com/live/dK8arrieLx8?si=geFnlfco9NnLaEWC
   researchmap_id: '51847073'
@@ -831,7 +872,9 @@
   affiliation_period: RIKEN (iTHEMS)
   topics:
   - lattice gauge theory
-  - theoretical physics
+  - confinement
+  - lattice QCD
+  - Monte Carlo simulation
   source: presentation.tex
   researchmap_id: '51761406'
   researchmap_type: presentations
@@ -866,7 +909,9 @@
   affiliation_period: RIKEN (iTHEMS)
   topics:
   - quantum resonance
-  - theoretical physics
+  - resurgence
+  - exact WKB
+  - quantum mechanics
   source: presentation.tex
   researchmap_id: '51742199'
   researchmap_type: presentations
@@ -908,6 +953,8 @@
   topics:
   - quantum resonance
   - exact WKB
+  - spectral theory
+  - resurgence
   source: presentation.tex
   researchmap_id: '51712255'
   researchmap_type: presentations
@@ -949,7 +996,10 @@
   affiliation_period: RIKEN (iTHEMS)
   topics:
   - confinement
-  - theoretical physics
+  - lattice field theory
+  - lattice gauge theory
+  - '''t Hooft flux'
+  - Monte Carlo simulation
   source: presentation.tex
   researchmap_id: '51598677'
   researchmap_type: presentations
@@ -991,8 +1041,11 @@
   year: 2025
   affiliation_period: RIKEN (iTHEMS)
   topics:
+  - lattice field theory
   - gradient flow
-  - theoretical physics
+  - renormalization group
+  - O(N) sigma model
+  - infrared fixed point
   source: presentation.tex
   researchmap_id: '51558533'
   researchmap_type: presentations
@@ -1033,7 +1086,9 @@
   affiliation_period: RIKEN (iTHEMS)
   topics:
   - quantum resonance
-  - theoretical physics
+  - spectral theory
+  - resurgence
+  - exact WKB
   source: presentation.tex
   researchmap_id: '51239096'
   researchmap_type: presentations
@@ -1075,6 +1130,8 @@
   topics:
   - quantum resonance
   - exact WKB
+  - quantum mechanics
+  - complex scaling method
   source: presentation.tex
   researchmap_id: '51221938'
   researchmap_type: presentations
@@ -1118,6 +1175,8 @@
   topics:
   - lattice gauge theory
   - gradient flow
+  - topology
+  - lattice field theory
   source: presentation.tex
 - id: presentation-2025-09-17-hybrid-monte-carlo-method-with-dynamical-flux-in-lattice-su
   type: presentations
@@ -1137,7 +1196,10 @@
   affiliation_period: RIKEN (iTHEMS)
   topics:
   - lattice gauge theory
-  - theoretical physics
+  - lattice field theory
+  - Monte Carlo simulation
+  - '''t Hooft flux'
+  - topological freezing
   source: presentation.tex
 - id: presentation-2025-09-16-gradient-flow-for-winding-numbers-in-real-space-representati
   type: presentations
@@ -1158,6 +1220,8 @@
   topics:
   - topology
   - gradient flow
+  - winding number
+  - topological phases of matter
   source: presentation.tex
 - id: presentation-2025-09-16-eigenstate-thermalization-hypothesis-with-projective-represe
   type: presentations
@@ -1179,6 +1243,7 @@
   - eigenstate thermalization hypothesis
   - quantum many-body theory
   - projective symmetry
+  - anomalies
   source: presentation.tex
 - id: researchmap:presentations:51060012
   type: presentations
@@ -1199,6 +1264,8 @@
   topics:
   - quantum resonance
   - exact WKB
+  - quantum mechanics
+  - nonperturbative methods
   source: presentation.tex
   researchmap_id: '51060012'
   researchmap_type: presentations
@@ -1240,6 +1307,8 @@
   topics:
   - quantum resonance
   - exact WKB
+  - quantum mechanics
+  - nonperturbative methods
   source: presentation.tex
   researchmap_id: '50751986'
   researchmap_type: presentations
@@ -1279,6 +1348,9 @@
   topics:
   - lattice gauge theory
   - confinement
+  - θ angle
+  - '''t Hooft loop'
+  - Monte Carlo simulation
   source: presentation.tex
   researchmap_id: '50705810'
   researchmap_type: presentations
@@ -1328,6 +1400,8 @@
   topics:
   - quantum resonance
   - exact WKB
+  - quantum mechanics
+  - nonperturbative methods
   source: presentation.tex
   researchmap_id: '50495186'
   researchmap_type: presentations
@@ -1371,6 +1445,7 @@
   - quantum resonance
   - exact WKB
   - quantum mechanics
+  - nonperturbative methods
   source: presentation.tex
   researchmap_id: '50266647'
   researchmap_type: presentations
@@ -1411,8 +1486,10 @@
   year: 2025
   affiliation_period: RIKEN (iTHEMS)
   topics:
-  - lattice gauge theory
   - topology
+  - lattice field theory
+  - winding number
+  - gradient flow
   source: presentation.tex
   researchmap_id: '50179324'
   researchmap_type: presentations
@@ -1445,8 +1522,10 @@
   year: 2025
   affiliation_period: RIKEN (iTHEMS)
   topics:
-  - lattice gauge theory
   - topology
+  - lattice field theory
+  - winding number
+  - gradient flow
   source: presentation.tex
   researchmap_id: '50053094'
   researchmap_type: presentations
@@ -1489,6 +1568,8 @@
   topics:
   - lattice gauge theory
   - generalized symmetry
+  - topology
+  - anomalies
   source: presentation.tex
   researchmap_id: '49465631'
   researchmap_type: presentations
@@ -1529,7 +1610,10 @@
   affiliation_period: RIKEN (iTHEMS)
   topics:
   - lattice gauge theory
-  - theoretical physics
+  - lattice field theory
+  - Monte Carlo simulation
+  - '''t Hooft flux'
+  - topological freezing
   source: presentation.tex
 - id: researchmap:presentations:49252473
   type: presentations
@@ -1551,6 +1635,7 @@
   - lattice gauge theory
   - generalized symmetry
   - topology
+  - anomalies
   source: presentation.tex
   researchmap_id: '49252473'
   researchmap_type: presentations
@@ -1589,6 +1674,8 @@
   topics:
   - lattice gauge theory
   - generalized symmetry
+  - topology
+  - Monte Carlo simulation
   source: presentation.tex
   researchmap_id: '48519655'
   researchmap_type: presentations
@@ -1627,6 +1714,8 @@
   topics:
   - lattice gauge theory
   - generalized symmetry
+  - topology
+  - anomalies
   source: presentation.tex
   researchmap_id: '48487432'
   researchmap_type: presentations
@@ -1669,6 +1758,8 @@
   topics:
   - quantum resonance
   - exact WKB
+  - quantum mechanics
+  - nonperturbative methods
   source: presentation.tex
   researchmap_id: '47845715'
   researchmap_type: presentations
@@ -1709,6 +1800,8 @@
   - lattice gauge theory
   - chiral gauge theory
   - bosonization
+  - lattice field theory
+  - excision method
   source: presentation.tex
 - id: presentation-2024-09-16-applications-of-numerical-computations-of-the-fractional-top
   type: presentations
@@ -1728,7 +1821,9 @@
   affiliation_period: RIKEN (iTHEMS)
   topics:
   - topology
-  - theoretical physics
+  - lattice gauge theory
+  - generalized symmetry
+  - Monte Carlo simulation
   source: presentation.tex
 - id: researchmap:presentations:47795057
   type: presentations
@@ -1749,6 +1844,8 @@
   topics:
   - lattice gauge theory
   - topology
+  - lattice field theory
+  - generalized symmetry
   source: presentation.tex
   researchmap_id: '47795057'
   researchmap_type: presentations
@@ -1790,6 +1887,8 @@
   topics:
   - lattice gauge theory
   - generalized symmetry
+  - topology
+  - anomalies
   source: presentation.tex
   researchmap_id: '47621210'
   researchmap_type: presentations
@@ -1830,8 +1929,8 @@
   topics:
   - lattice gauge theory
   - generalized symmetry
-  - confinement
   - anomalies
+  - topology
   source: presentation.tex
   researchmap_id: '47564959'
   researchmap_type: presentations
@@ -1874,6 +1973,8 @@
   - lattice gauge theory
   - chiral gauge theory
   - bosonization
+  - lattice field theory
+  - excision method
   source: presentation.tex
 - id: presentation-2024-08-01-numerical-simulation-of-fractional-topological-charge-in-su
   type: presentations
@@ -1895,6 +1996,8 @@
   - lattice gauge theory
   - generalized symmetry
   - topology
+  - lattice field theory
+  - Monte Carlo simulation
   source: presentation.tex
 - id: researchmap:presentations:47264837
   type: presentations
@@ -1913,9 +2016,11 @@
   year: 2024
   affiliation_period: RIKEN (iTHEMS)
   topics:
-  - lattice gauge theory
+  - lattice field theory
   - gradient flow
   - renormalization group
+  - O(N) sigma model
+  - infrared fixed point
   source: presentation.tex
   researchmap_id: '47264837'
   researchmap_type: presentations
@@ -1964,6 +2069,8 @@
   topics:
   - lattice gauge theory
   - anomalies
+  - generalized symmetry
+  - lattice field theory
   source: presentation.tex
   researchmap_id: '47151001'
   researchmap_type: presentations
@@ -2004,8 +2111,10 @@
   year: 2024
   affiliation_period: RIKEN (iTHEMS)
   topics:
+  - lattice gauge theory
   - generalized symmetry
-  - theoretical physics
+  - topology
+  - Monte Carlo simulation
   source: presentation.tex
   researchmap_id: '46308405'
   researchmap_type: presentations
@@ -2048,6 +2157,8 @@
   topics:
   - lattice gauge theory
   - generalized symmetry
+  - topology
+  - anomalies
   source: presentation.tex
   researchmap_id: '45954847'
   researchmap_type: presentations
@@ -2086,7 +2197,10 @@
   affiliation_period: Osaka University
   topics:
   - lattice gauge theory
-  - theoretical physics
+  - generalized symmetry
+  - lattice field theory
+  - non-invertible symmetry
+  - axial anomaly
   source: presentation.tex
 - id: researchmap:presentations:45836747
   type: presentations
@@ -2107,6 +2221,8 @@
   topics:
   - lattice gauge theory
   - generalized symmetry
+  - lattice field theory
+  - topology
   source: presentation.tex
   researchmap_id: '45836747'
   researchmap_type: presentations
@@ -2147,7 +2263,10 @@
   affiliation_period: Osaka University
   topics:
   - lattice gauge theory
-  - theoretical physics
+  - generalized symmetry
+  - lattice field theory
+  - non-invertible symmetry
+  - axial anomaly
   source: presentation.tex
   researchmap_id: '45606945'
   researchmap_type: presentations
@@ -2190,7 +2309,10 @@
   affiliation_period: Osaka University
   topics:
   - lattice gauge theory
-  - theoretical physics
+  - generalized symmetry
+  - lattice field theory
+  - non-invertible symmetry
+  - axial anomaly
   source: presentation.tex
 - id: researchmap:presentations:44159800
   type: presentations
@@ -2209,9 +2331,11 @@
   year: 2023
   affiliation_period: Osaka University
   topics:
-  - lattice gauge theory
+  - lattice field theory
   - gradient flow
   - renormalization group
+  - O(N) sigma model
+  - infrared fixed point
   source: presentation.tex
   researchmap_id: '44159800'
   researchmap_type: presentations
@@ -2254,6 +2378,7 @@
   - lattice gauge theory
   - generalized symmetry
   - topology
+  - higher-group symmetry
   source: presentation.tex
   researchmap_id: '43998769'
   researchmap_type: presentations
@@ -2292,6 +2417,8 @@
   topics:
   - lattice gauge theory
   - generalized symmetry
+  - topology
+  - anomalies
   source: presentation.tex
   researchmap_id: '43635383'
   researchmap_type: presentations
@@ -2334,8 +2461,8 @@
   topics:
   - lattice gauge theory
   - generalized symmetry
-  - confinement
   - anomalies
+  - topology
   source: presentation.tex
   researchmap_id: '43584104'
   researchmap_type: presentations
@@ -2373,6 +2500,9 @@
   topics:
   - lattice gauge theory
   - generalized symmetry
+  - lattice field theory
+  - higher-group symmetry
+  - instantons
   source: presentation.tex
   researchmap_id: '43467567'
   researchmap_type: presentations
@@ -2424,6 +2554,9 @@
   topics:
   - lattice gauge theory
   - generalized symmetry
+  - lattice field theory
+  - excision method
+  - anomalies
   source: presentation.tex
 - id: presentation-2023-09-16-fractional-topological-charge-in-4d-lattice-su-n-gauge-theor
   type: presentations
@@ -2444,6 +2577,9 @@
   topics:
   - lattice gauge theory
   - topology
+  - generalized symmetry
+  - '''t Hooft flux'
+  - anomalies
   source: presentation.tex
 - id: researchmap:presentations:42961466
   type: presentations
@@ -2464,6 +2600,9 @@
   topics:
   - lattice gauge theory
   - generalized symmetry
+  - lattice field theory
+  - higher-group symmetry
+  - instantons
   source: presentation.tex
   researchmap_id: '42961466'
   researchmap_type: presentations
@@ -2515,8 +2654,9 @@
   topics:
   - lattice gauge theory
   - generalized symmetry
-  - confinement
   - anomalies
+  - lattice field theory
+  - θ angle
   source: presentation.tex
 - id: presentation-2022-09-08-formulation-of-fractional-topological-charge-in-lattice-gaug
   type: presentations
@@ -2537,6 +2677,9 @@
   topics:
   - lattice gauge theory
   - topology
+  - generalized symmetry
+  - '''t Hooft flux'
+  - anomalies
   source: presentation.tex
 - id: presentation-2022-09-06-constraints-on-the-phase-structure-of-linear-quiver-gauge-th
   type: presentations
@@ -2555,9 +2698,11 @@
   year: 2022
   affiliation_period: Osaka University
   topics:
-  - lattice gauge theory
+  - anomalies
   - gauge theory
   - anomaly matching
+  - generalized symmetry
+  - chiral symmetry breaking
   source: presentation.tex
 - id: presentation-2022-03-15-analysis-of-fixed-point-in-3-dimensional-o-n-scalar-model-us
   type: presentations
@@ -2576,8 +2721,11 @@
   year: 2022
   affiliation_period: Osaka University
   topics:
+  - lattice field theory
   - gradient flow
-  - theoretical physics
+  - renormalization group
+  - O(N) sigma model
+  - infrared fixed point
   source: presentation.tex
 - id: researchmap:presentations:33710917
   type: presentations
@@ -2599,6 +2747,8 @@
   - Landau–Ginzburg model
   - supersymmetry
   - conformal field theory
+  - lattice field theory
+  - numerical simulation
   source: presentation.tex
   researchmap_id: '33710917'
   researchmap_type: presentations
@@ -2640,7 +2790,9 @@
   affiliation_period: Osaka University
   topics:
   - compactified field theory
-  - theoretical physics
+  - resurgence
+  - renormalons
+  - semiclassical field theory
   source: presentation.tex
 - id: presentation-2021-03-12-counterargument-to-the-expected-resurgence-structure-concern
   type: presentations
@@ -2661,6 +2813,8 @@
   topics:
   - resurgence
   - semiclassical field theory
+  - compactified field theory
+  - renormalons
   source: presentation.tex
 - id: researchmap:presentations:31493460
   type: presentations
@@ -2680,7 +2834,9 @@
   affiliation_period: Kyushu University
   topics:
   - compactified field theory
-  - theoretical physics
+  - resurgence
+  - renormalons
+  - semiclassical field theory
   source: presentation.tex
   researchmap_id: '31493460'
   researchmap_type: presentations
@@ -2722,7 +2878,9 @@
   affiliation_period: Kyushu University
   topics:
   - compactified field theory
-  - theoretical physics
+  - resurgence
+  - renormalons
+  - semiclassical field theory
   source: presentation.tex
   researchmap_id: '30158072'
   researchmap_type: presentations
@@ -2765,6 +2923,8 @@
   - renormalons
   - resurgence
   - compactified field theory
+  - QCD(adj.)
+  - twisted boundary conditions
   source: presentation.tex
   researchmap_id: '30091767'
   researchmap_type: presentations
@@ -2812,6 +2972,8 @@
   topics:
   - resurgence
   - semiclassical field theory
+  - compactified field theory
+  - renormalons
   source: presentation.tex
   researchmap_id: '30072791'
   researchmap_type: presentations
@@ -2854,7 +3016,9 @@
   affiliation_period: Kyushu University
   topics:
   - compactified field theory
-  - theoretical physics
+  - resurgence
+  - renormalons
+  - semiclassical field theory
   source: presentation.tex
   researchmap_id: '29720697'
   researchmap_type: presentations
@@ -2896,7 +3060,9 @@
   affiliation_period: Kyushu University
   topics:
   - compactified field theory
-  - theoretical physics
+  - resurgence
+  - renormalons
+  - semiclassical field theory
   source: presentation.tex
   researchmap_id: '29555725'
   researchmap_type: presentations
@@ -2937,7 +3103,9 @@
   affiliation_period: Kyushu University
   topics:
   - compactified field theory
-  - theoretical physics
+  - resurgence
+  - renormalons
+  - twisted boundary conditions
   source: presentation.tex
   researchmap_id: '29367543'
   researchmap_type: presentations
@@ -2978,7 +3146,9 @@
   affiliation_period: Kyushu University
   topics:
   - gradient flow
-  - theoretical physics
+  - renormalization group
+  - lattice field theory
+  - infrared fixed point
   source: presentation.tex
   references_discussed_en:
   - Stochastic Renormalization Group and Gradient Flow
@@ -3002,6 +3172,8 @@
   - Landau–Ginzburg model
   - supersymmetry
   - conformal field theory
+  - lattice field theory
+  - numerical simulation
   source: presentation.tex
   researchmap_id: '27686342'
   researchmap_type: presentations
@@ -3046,6 +3218,8 @@
   - renormalons
   - resurgence
   - compactified field theory
+  - ℂP^(N−1) model
+  - large N expansion
   source: presentation.tex
   researchmap_id: '26018806'
   researchmap_type: presentations
@@ -3099,6 +3273,8 @@
   - renormalons
   - resurgence
   - compactified field theory
+  - QCD(adj.)
+  - large N expansion
   source: presentation.tex
 - id: researchmap:presentations:26018930
   type: presentations
@@ -3118,7 +3294,10 @@
   affiliation_period: Kyushu University
   topics:
   - compactified field theory
-  - theoretical physics
+  - supersymmetry
+  - ℂP^(N−1) model
+  - large N expansion
+  - resurgence
   source: presentation.tex
   researchmap_id: '26018930'
   researchmap_type: presentations
@@ -3163,6 +3342,8 @@
   - renormalons
   - resurgence
   - compactified field theory
+  - ℂP^(N−1) model
+  - large N expansion
   source: presentation.tex
   researchmap_id: '26018801'
   researchmap_type: presentations
@@ -3207,6 +3388,7 @@
   - resurgence
   - compactified field theory
   - supersymmetry
+  - ℂP^(N−1) model
   source: presentation.tex
   researchmap_id: '26018906'
   researchmap_type: presentations
@@ -3247,7 +3429,9 @@
   year: 2019
   affiliation_period: Kyushu University
   topics:
-  - theoretical physics
+  - large N expansion
+  - large N reduction
+  - quantum field theory
   source: presentation.tex
 - id: researchmap:presentations:26018778
   type: presentations
@@ -3269,6 +3453,8 @@
   - Landau–Ginzburg model
   - supersymmetry
   - conformal field theory
+  - lattice field theory
+  - numerical simulation
   source: presentation.tex
   researchmap_id: '26018778'
   researchmap_type: presentations
@@ -3312,6 +3498,8 @@
   - Landau–Ginzburg model
   - supersymmetry
   - conformal field theory
+  - lattice field theory
+  - numerical simulation
   source: presentation.tex
   researchmap_id: '26018897'
   researchmap_type: presentations
@@ -3352,8 +3540,11 @@
   year: 2019
   affiliation_period: Kyushu University
   topics:
+  - lattice gauge theory
   - gradient flow
   - supersymmetry
+  - lattice field theory
+  - supercurrent
   source: presentation.tex
   researchmap_id: '26018759'
   researchmap_type: presentations
@@ -3398,7 +3589,10 @@
   year: 2019
   affiliation_period: Kyushu University
   topics:
-  - theoretical physics
+  - sign problem
+  - Lefschetz thimbles
+  - Monte Carlo simulation
+  - lattice field theory
   source: presentation.tex
 - id: researchmap:presentations:26018871
   type: presentations
@@ -3420,6 +3614,8 @@
   - Landau–Ginzburg model
   - supersymmetry
   - conformal field theory
+  - lattice field theory
+  - numerical simulation
   source: presentation.tex
   researchmap_id: '26018871'
   researchmap_type: presentations
@@ -3463,6 +3659,8 @@
   - Landau–Ginzburg model
   - supersymmetry
   - conformal field theory
+  - lattice field theory
+  - numerical simulation
   source: presentation.tex
   researchmap_id: '26018858'
   researchmap_type: presentations
@@ -3506,6 +3704,8 @@
   - Landau–Ginzburg model
   - supersymmetry
   - conformal field theory
+  - lattice field theory
+  - numerical simulation
   source: presentation.tex
   researchmap_id: '26018733'
   researchmap_type: presentations
@@ -3550,6 +3750,8 @@
   - Landau–Ginzburg model
   - supersymmetry
   - conformal field theory
+  - lattice field theory
+  - numerical simulation
   source: presentation.tex
   researchmap_id: '26018718'
   researchmap_type: presentations
@@ -3593,6 +3795,8 @@
   - gradient flow
   - renormalization group
   - Wilsonian renormalization group
+  - O(N) sigma model
+  - infrared fixed point
   source: presentation.tex
   researchmap_id: '26018984'
   researchmap_type: presentations
@@ -3633,7 +3837,10 @@
   year: 2018
   affiliation_period: Kyushu University
   topics:
-  - theoretical physics
+  - running coupling
+  - asymptotic freedom
+  - renormalization group
+  - lattice field theory
   source: presentation.tex
 - id: researchmap:presentations:26018709
   type: presentations
@@ -3655,6 +3862,8 @@
   - Landau–Ginzburg model
   - supersymmetry
   - conformal field theory
+  - lattice field theory
+  - numerical simulation
   source: presentation.tex
   researchmap_id: '26018709'
   researchmap_type: presentations
@@ -3699,6 +3908,8 @@
   topics:
   - anomalies
   - gradient flow
+  - axial anomaly
+  - energy–momentum tensor
   source: presentation.tex
 - id: presentation-2018-03-23-4d-n-2-susy-super-current-in-terms-of-the-gradient-flow
   type: presentations
@@ -3717,8 +3928,11 @@
   year: 2018
   affiliation_period: Kyushu University
   topics:
+  - lattice gauge theory
   - gradient flow
-  - theoretical physics
+  - supersymmetry
+  - lattice field theory
+  - supercurrent
   source: presentation.tex
 - id: researchmap:presentations:26018696
   type: presentations
@@ -3740,6 +3954,8 @@
   - Landau–Ginzburg model
   - supersymmetry
   - conformal field theory
+  - lattice field theory
+  - numerical simulation
   source: presentation.tex
   researchmap_id: '26018696'
   researchmap_type: presentations
@@ -3779,6 +3995,7 @@
   - Landau–Ginzburg model
   - supersymmetry
   - conformal field theory
+  - minimal models
   source: presentation.tex
   researchmap_id: '26018946'
   researchmap_type: presentations
@@ -3819,6 +4036,8 @@
   - Landau–Ginzburg model
   - supersymmetry
   - conformal field theory
+  - lattice field theory
+  - numerical simulation
   source: presentation.tex
   researchmap_id: '26018940'
   researchmap_type: presentations
@@ -3863,6 +4082,8 @@
   - Landau–Ginzburg model
   - supersymmetry
   - conformal field theory
+  - lattice field theory
+  - numerical simulation
   source: presentation.tex
   researchmap_id: '26018670'
   researchmap_type: presentations
@@ -3903,7 +4124,10 @@
   year: 2017
   affiliation_period: Kyushu University
   topics:
-  - theoretical physics
+  - string theory
+  - superstrings
+  - supersymmetry
+  - conformal field theory
   source: presentation.tex
   references_discussed_en:
   - Conformal field theory
@@ -3927,6 +4151,8 @@
   - Landau–Ginzburg model
   - supersymmetry
   - conformal field theory
+  - lattice field theory
+  - numerical simulation
   source: presentation.tex
   researchmap_id: '26018662'
   researchmap_type: presentations
@@ -3970,7 +4196,9 @@
   affiliation_period: Kyushu University
   topics:
   - chiral gauge theory
-  - theoretical physics
+  - lattice field theory
+  - overlap fermions
+  - gradient flow
   source: presentation.tex
 - id: presentation-2017-09-14-gradient-flow-and-the-wilsonian-renormalization-group-flow
   type: presentations
@@ -3992,6 +4220,8 @@
   - gradient flow
   - renormalization group
   - Wilsonian renormalization group
+  - O(N) sigma model
+  - infrared fixed point
   source: presentation.tex
 - id: researchmap:presentations:26018834
   type: presentations
@@ -4011,7 +4241,9 @@
   affiliation_period: Kyushu University
   topics:
   - chiral gauge theory
-  - theoretical physics
+  - lattice field theory
+  - overlap fermions
+  - gradient flow
   source: presentation.tex
   researchmap_id: '26018834'
   researchmap_type: presentations
@@ -4058,6 +4290,8 @@
   topics:
   - anomalies
   - chiral gauge theory
+  - lattice field theory
+  - overlap fermions
   source: presentation.tex
   researchmap_id: '26018638'
   researchmap_type: presentations
@@ -4101,6 +4335,8 @@
   topics:
   - anomalies
   - chiral gauge theory
+  - lattice field theory
+  - overlap fermions
   source: presentation.tex
   researchmap_id: '26018623'
   researchmap_type: presentations
@@ -4140,6 +4376,8 @@
   topics:
   - anomalies
   - chiral gauge theory
+  - lattice field theory
+  - overlap fermions
   source: presentation.tex
   researchmap_id: '26018827'
   researchmap_type: presentations
@@ -4181,5 +4419,8 @@
   year: 2016
   affiliation_period: Kyushu University
   topics:
-  - theoretical physics
+  - chiral gauge theory
+  - lattice field theory
+  - overlap fermions
+  - gradient flow
   source: presentation.tex

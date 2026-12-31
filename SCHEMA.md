@@ -105,7 +105,7 @@ A dated, individually identified peer review is an `activity`; a standing refere
 - `doi`, `doi_url`: DOI of the journal version, shown as "DOI" in the viewer.
 - `doi_zenodo`, `doi_zenodo_url`: DOI of a preprint on Zenodo, shown as "Zenodo". A Zenodo DOI given as `doi` or `url` in the TeX, BibTeX, or ResearchMap source is always stored here, so it is kept when the paper gets a journal DOI later.
 - `bibtex_source`: BibTeX provenance.
-- `topics`: lightweight discovery tags, not a controlled ontology. Automatic inference is additive and does not remove manual topics.
+- `topics`: discovery tags, usually four or five: the field, the points of interest, and the method. They are edited by hand in the YAML files. The importers suggest topics only for a new record and never change the topics that a record already has. Use the same word for the same thing, since the viewer groups records by the exact topic.
 
 The PhD thesis (`hdl: 2324/4474929`) carries:
 

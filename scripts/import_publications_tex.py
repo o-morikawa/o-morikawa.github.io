@@ -5,10 +5,9 @@ import argparse
 import re
 from pathlib import Path
 
-from import_bib import arxiv_date, affiliation_from_arxiv, infer_topics, tex_to_text
+from import_bib import arxiv_date, affiliation_from_arxiv, infer_topics, keep_topics, tex_to_text
 from sync_utils import (
-    expand_zero_arg_macros, load_yaml, load_zero_arg_macros, match_zenodo,
-    merge_unique, norm, same_author_list, save_yaml, section_text, set_zenodo,
+    expand_zero_arg_macros, load_yaml, load_zero_arg_macros, match_zenodo, norm, same_author_list, save_yaml, section_text, set_zenodo,
     similarity, slug, split_top_level_items,
 )
 
@@ -290,7 +289,6 @@ def upsert(path: Path, incoming, title_key: str, scholarly=False):
             records.append(inc); added += 1; continue
         updated += 1
         # LaTeX defines the current roster/title/status, but enrichment fields survive.
-        old_topics = r.get('topics') or []
         if scholarly and r.get('inspire_bibkey') and inc.get('authors'):
             if not same_author_list(r.get('authors'), inc['authors']):
                 r['authors_latex'] = inc['authors']
@@ -305,8 +303,7 @@ def upsert(path: Path, incoming, title_key: str, scholarly=False):
                 continue
             if scholarly or k in base_overwrite or k == 'authors' or not r.get(k):
                 r[k] = v
-        new_topics = [t for t in (inc.get('topics') or []) if not (t == 'theoretical physics' and old_topics)]
-        r['topics'] = merge_unique(old_topics, new_topics)
+        r['topics'] = keep_topics(r, inc)
     # Deterministic newest-first ordering without deleting records absent from the TeX source.
     def sk(r):
         return (str(r.get('arxiv_date') or r.get('start_date') or r.get('year') or ''), str(r.get('id') or ''))

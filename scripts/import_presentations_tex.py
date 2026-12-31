@@ -5,9 +5,9 @@ import argparse
 import re
 from pathlib import Path
 
-from import_bib import infer_topics, tex_to_text
+from import_bib import infer_topics, keep_topics, tex_to_text
 from sync_utils import (
-    load_yaml, merge_unique, norm, save_yaml, section_text, similarity, slug,
+    load_yaml, norm, save_yaml, section_text, similarity, slug,
     split_top_level_items, load_zero_arg_macros, expand_zero_arg_macros,
 )
 
@@ -161,7 +161,6 @@ def sync(tex_path: Path, yaml_path: Path):
         if r is None:
             records.append(inc); added += 1; continue
         updated += 1
-        old_topics = r.get('topics') or []
         protected_date = bool(r.get('date_note'))
         date_disagrees = protected_date and r.get('start_date') != inc.get('start_date')
         if date_disagrees:
@@ -180,7 +179,7 @@ def sync(tex_path: Path, yaml_path: Path):
             if k in {'url', 'references_discussed_en'} and v is None:
                 continue
             r[k] = v
-        r['topics'] = merge_unique(old_topics, inc.get('topics') or [])
+        r['topics'] = keep_topics(r, inc)
     records.sort(key=lambda r: (str(r.get('start_date') or ''), str(r.get('id') or '')), reverse=True)
     save_yaml(yaml_path, records)
     return len(incoming), added, updated, len(records)

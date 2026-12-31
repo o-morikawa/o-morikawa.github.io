@@ -47,7 +47,8 @@ input,select{width:100%;font:inherit;padding:.68rem .78rem;border:1px solid #888
 .badge{display:inline-block;font-size:.73rem;border:1px solid #8886;border-radius:999px;padding:.05rem .42rem;white-space:nowrap}
 .title{font-weight:700;font-size:1.04rem;margin:.14rem 0}.jp{font-weight:500;opacity:.78;margin-top:.08rem}
 .authors,.venue,.detail{font-size:.93rem;margin:.12rem 0}.venue,.detail{opacity:.8}.links{font-size:.89rem;margin-top:.28rem}a{color:inherit}
-.tags{display:flex;flex-wrap:wrap;gap:.32rem;margin-top:.42rem}.tag{opacity:.76;font-size:.75rem;border:1px solid #8885;border-radius:999px;padding:.04rem .4rem}
+.tags{display:flex;flex-wrap:wrap;gap:.32rem;margin-top:.42rem}.tag{opacity:.76;font-family:inherit;font-size:.75rem;line-height:inherit;color:inherit;background:none;border:1px solid #8885;border-radius:999px;padding:.04rem .4rem;cursor:pointer}
+.tag:hover,.tag:focus-visible,.tag.on{opacity:1;border-color:currentColor}.tag.on{font-weight:600}@media(pointer:coarse){.tag{padding:.26rem .62rem}}
 .key{opacity:.42;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.72rem;margin-top:.38rem}.empty{padding:2rem 0;opacity:.65}
 @media(max-width:760px){.controls{grid-template-columns:1fr 1fr}}@media(max-width:480px){.controls{grid-template-columns:1fr}}
 </style>
@@ -74,6 +75,8 @@ const JA=/[\\u3040-\\u30ff\\u4e00-\\u9fff]/;
 function titleBlock(r){let en=r.title_en||r.title||'',ja=r.title_ja||'';if(en&&!JA.test(ja))ja='';if(lang.value==='en')return `<div class="title">${esc(en||ja)}</div>`;if(lang.value==='ja')return `<div class="title">${esc(ja||en)}</div>`;return `<div class="title">${esc(en||ja)}</div>${ja&&ja!==en?`<div class="jp">${esc(ja)}</div>`:''}`}
 function bilingual(en,ja){if(lang.value==='en')return en||ja||'';if(lang.value==='ja')return ja||en||'';return [en,ja&&ja!==en?ja:null].filter(Boolean).join(' / ')}
 function links(r){let a=[];for(const [u,l] of [[r.slides_url,'Slides'],[r.researchmap_url,'ResearchMap'],[r.arxiv_url,r.arxiv?'arXiv:'+r.arxiv:'arXiv'],[r.doi_zenodo_url,'Zenodo'],[r.doi_url,'DOI'],[r.inspire_url,'INSPIRE'],[r.url,'link']])if(u)a.push(`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(l)}</a>`);if(r.urls)for(const [k,u] of Object.entries(r.urls))if(u){const dl=k==='bibtex'?' download':'';a.push(`<a href="${esc(u)}" target="_blank" rel="noopener"${dl}>${esc(pretty(k))}</a>`)}return a.join(' · ')}
+let topic='';
+const tag=(t,label)=>`<button type="button" class="tag${t===topic?' on':''}" data-topic="${esc(t)}" aria-pressed="${t===topic}">${esc(label)}</button>`;
 function render(r){
  const date=r.start_date||r.arxiv_date||r.year||'';const meta=[date,r.affiliation_period,r.kind,r.status].filter(Boolean).map(esc).join(' · ');let body='';
  if(r.type==='profile'){
@@ -84,13 +87,17 @@ function render(r){
  else if(r.type==='publications'){let v=[r.journal,r.volume,r.number,r.pages||r.article_number].filter(Boolean).join(' · ');if(v)body+=`<div class="venue">${esc(v)}</div>`}
  else if(r.type==='cv'){let o=bilingual(r.organization_en,r.organization_ja);if(o)body+=`<div class="venue">${esc(o)}</div>`;let e=bilingual(r.event_en,r.event_ja);if(e)body+=`<div class="detail">${esc(e)}</div>`;if(r.kind==='grant'){let pt=bilingual(r.project_title_en,r.project_title_ja);let d=[r.grant_number,pt].filter(Boolean).join(' · ');if(d)body+=`<div class="detail">${esc(d)}</div>`}if(r.kind==='award'){let d=bilingual(r.description_en,r.description_ja);if(d)body+=`<div class="detail">${esc(d)}</div>`;if(r.related_publication){let rp=[r.related_publication.authors?.join(', '),r.related_publication.title,r.related_publication.journal].filter(Boolean).join(' · ');if(rp)body+=`<div class="detail">${esc(rp)}</div>`}}}
  else if(r.type==='software'){let d=bilingual(r.description_en,r.description_ja);if(d)body+=`<div class="detail">${esc(d)}</div>`}
- const lk=links(r);if(lk)body+=`<div class="links">${lk}</div>`;if(r.topics?.length)body+=`<div class="tags">${r.topics.map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</div>`;return `<article id="${esc(r.id)}"><div class="row"><div class="meta">${meta}</div><span class="badge">${esc(r.type)}</span></div>${body}<div class="key">${esc(r.id)}</div></article>`}
+ const lk=links(r);if(lk)body+=`<div class="links">${lk}</div>`;if(r.topics?.length)body+=`<div class="tags">${r.topics.map(t=>tag(t,t)).join('')}</div>`;return `<article id="${esc(r.id)}"><div class="row"><div class="meta">${meta}</div><span class="badge">${esc(r.type)}</span></div>${body}<div class="key">${esc(r.id)}</div></article>`}
 
 function addOptions(el,vals){[...new Set(vals.filter(Boolean))].sort().forEach(v=>{let o=document.createElement('option');o.value=v;o.textContent=pretty(v);el.appendChild(o)})}
 addOptions(type,data.map(r=>r.type));addOptions(kind,data.map(r=>r.kind));
-const p=new URLSearchParams(location.search);q.value=p.get('q')||'';type.value=p.get('type')||'';kind.value=p.has('kind')?p.get('kind'):'profile';lang.value=p.get('lang')||'both';
-function update(){let terms=q.value.trim().toLowerCase().split(/\\s+/).filter(Boolean);let rows=data.filter(r=>{if(type.value&&r.type!==type.value)return false;if(kind.value&&r.kind!==kind.value)return false;if(!terms.length)return true;let text=flatten(r).join(' ').toLowerCase();return terms.every(term=>text.includes(term))});count.textContent=`${rows.length} / ${data.length} records`;list.innerHTML=rows.length?rows.map(render).join(''):'<div class="empty">No matching records.</div>';let x=new URLSearchParams();if(q.value)x.set('q',q.value);if(type.value)x.set('type',type.value);x.set('kind',kind.value);if(lang.value!=='both')x.set('lang',lang.value);try{history.replaceState(null,'',location.pathname+(x.toString()?'?'+x:''))}catch(e){}}
-[q,type,kind,lang].forEach(e=>e.addEventListener(e===q?'input':'change',update));update();
+function readURL(){const p=new URLSearchParams(location.search);topic=p.get('topic')||'';q.value=p.get('q')||'';type.value=p.get('type')||'';kind.value=p.has('kind')?p.get('kind'):topic?'':'profile';lang.value=p.get('lang')||'both'}
+function update(push){let terms=q.value.trim().toLowerCase().split(/\\s+/).filter(Boolean);let rows=data.filter(r=>{if(type.value&&r.type!==type.value)return false;if(kind.value&&r.kind!==kind.value)return false;if(topic&&!(r.topics||[]).includes(topic))return false;if(!terms.length)return true;let text=flatten(r).join(' ').toLowerCase();return terms.every(term=>text.includes(term))});count.innerHTML=`${rows.length} / ${data.length} records`+(topic?' · '+tag(topic,topic+' ×'):'');list.innerHTML=rows.length?rows.map(render).join(''):'<div class="empty">No matching records.</div>';let x=new URLSearchParams();if(topic)x.set('topic',topic);if(q.value)x.set('q',q.value);if(type.value)x.set('type',type.value);x.set('kind',kind.value);if(lang.value!=='both')x.set('lang',lang.value);try{history[push===true?'pushState':'replaceState'](null,'',location.pathname+(x.toString()?'?'+x:''))}catch(e){}}
+[q,type,kind,lang].forEach(e=>e.addEventListener(e===q?'input':'change',update));
+// A topic shows all records that have it; pressing it again shows everything.
+document.addEventListener('click',e=>{const b=e.target.closest('[data-topic]');if(!b)return;topic=b.dataset.topic===topic?'':b.dataset.topic;q.value=type.value=kind.value='';update(true);scrollTo(0,0)});
+addEventListener('popstate',()=>{readURL();update()});
+readURL();update();
 </script></body></html>'''
 
 def main():

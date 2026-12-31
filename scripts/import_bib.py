@@ -9,7 +9,7 @@ from urllib.parse import quote
 import yaml
 
 from id_utils import promote_id
-from sync_utils import match_zenodo, merge_unique, norm, same_author_list, set_zenodo, similarity
+from sync_utils import match_zenodo, norm, same_author_list, set_zenodo, similarity
 
 
 def split_entries(text: str):
@@ -257,86 +257,124 @@ def infer_kind(entry_type: str, fields: dict, key: str):
 
 
 def infer_topics(title: str, fields: dict):
-    t = title.lower()
+    """Suggest topics for a new record from its title and arXiv class.
+
+    The suggestion is only a start.  The topics in the YAML file are edited by
+    hand afterwards, and the importers do not change them (see keep_topics).
+    """
+    t = title.lower().replace('--', '-').replace('–', '-').replace('~', ' ')
+    primary = fields.get('primaryClass')
     topics = []
+
+    def has(*xs):
+        return any(x in t for x in xs)
 
     def add(*xs):
         for x in xs:
             if x not in topics:
                 topics.append(x)
 
-    if any(x in t for x in ['black-hole', 'black hole', 'quasinormal', 'ringdown']):
-        add('black holes', 'quasinormal modes')
+    if has('black-hole', 'black hole', 'quasinormal', 'ringdown'):
+        add('black holes')
+    if has('quasinormal', 'ringdown'):
+        add('quasinormal modes')
     if 'nuclear' in t:
         add('nuclear reactions')
-    if 'resonance' in t or 'resonant' in t:
+    if has('resonance', 'resonant'):
         add('quantum resonance')
     if 'exceptional point' in t:
         add('exceptional points')
-    if 'complex scaling' in t:
+    if has('complex scaling', 'complex-scaling'):
         add('complex scaling method')
     if 'scattering' in t:
         add('scattering theory')
     if 'exact wkb' in t:
-        add('exact WKB', 'quantum resonance')
+        add('exact WKB')
+    if 'resurgen' in t:
+        add('resurgence')
     if 'quantum mechanics' in t:
         add('quantum mechanics')
+    if 'non-hermitian' in t:
+        add('non-Hermitian physics')
     if 'rigged hilbert' in t:
         add('rigged Hilbert space', 'spectral theory')
+    if 'spectral theory' in t:
+        add('spectral theory')
+    if 'geometric phase' in t:
+        add('geometric phase')
 
     if 'eigenstate thermalization' in t:
         add('eigenstate thermalization hypothesis', 'quantum many-body theory')
     if 'projective representation' in t:
         add('projective symmetry')
 
-    if any(x in t for x in ['lattice', 'yang–mills', 'yang-mills', 'gauge theory', 'gauge theories']):
-        add('lattice gauge theory')
-    if any(x in t for x in ['generalized symmetr', 'higher-form', 'higher-group', 'noninvertible', '2-form gauge', 'magnetic operators']):
+    lattice = 'lattice' in t or primary == 'hep-lat'
+    if has('yang-mills', 'gauge theory', 'gauge theories', 'gauge field'):
+        add('lattice gauge theory' if lattice else 'gauge theory')
+    if lattice:
+        add('lattice field theory')
+    if has('monte carlo'):
+        add('Monte Carlo simulation')
+    if has('generalized symmetr', 'higher-form', 'higher form', 'higher-group', '1-form', 'one-form', '2-form',
+           'noninvertible', 'non-invertible', 'magnetic operators'):
         add('generalized symmetry')
-    if any(x in t for x in ["'t hooft", "'t~hooft", 'dyon condensation', 'confining phase', 'partition function']):
+    if 'higher-group' in t:
+        add('higher-group symmetry')
+    if has('noninvertible', 'non-invertible'):
+        add('non-invertible symmetry')
+    if has('confinement', 'confining', 'dyon condensation', 'hooft partition function'):
         add('confinement')
-    if 'topological charge' in t or 'topology' in t or 'winding number' in t:
+    if 'hooft loop' in t:
+        add("'t Hooft loop")
+    if 'θ' in t:
+        add('θ angle')
+    if has('topological charge', 'topology', 'winding number'):
         add('topology')
-    if 'anomaly' in t:
+    if 'winding number' in t:
+        add('winding number')
+    if has('anomaly', 'anomalies'):
         add('anomalies')
-    if 'chiral gauge' in t or 'chiral overlap' in t:
+    if 'anomaly matching' in t:
+        add('anomaly matching')
+    if has('chiral gauge', 'chiral overlap'):
         add('chiral gauge theory')
-    if 'bosonization' in t:
+    if 'overlap operator' in t:
+        add('overlap fermions')
+    if 'bosoniz' in t:
         add('bosonization')
 
-    if 'gradient flow' in t:
+    if 'gradient flow' in t or 'gradient-flow' in t:
         add('gradient flow')
-    if 'renormalization group' in t or 'rg fixed point' in t:
+    if has('renormalization group', 'rg fixed point'):
         add('renormalization group')
+    if 'wilsonian' in t:
+        add('Wilsonian renormalization group')
+    if 'o(n)' in t:
+        add('O(N) sigma model')
     if 'renormalon' in t:
         add('renormalons', 'resurgence')
     if 'bion' in t:
         add('resurgence', 'semiclassical field theory')
-    if 's^1' in t or 'compactified' in t:
+    if has('s^1', 'compactified'):
         add('compactified field theory')
 
-    if 'landau–ginzburg' in t or 'landau-ginzburg' in t:
+    if 'landau-ginzburg' in t:
         add('Landau–Ginzburg model', 'supersymmetry', 'conformal field theory')
-    if 'super yang–mills' in t or 'supercurrent' in t or 'supersymmetric' in t:
+    if has('super yang-mills', 'supercurrent', 'supersymmetric', 'susy'):
         add('supersymmetry')
-    if 'linear quiver' in t:
-        add('gauge theory', 'anomaly matching')
-    if 'wilsonian' in t:
-        add('Wilsonian renormalization group')
 
-    primary = fields.get('primaryClass')
-    if primary == 'hep-lat':
-        add('lattice field theory')
-    elif primary == 'quant-ph':
+    if primary == 'quant-ph':
         add('quantum mechanics')
     elif primary == 'gr-qc' and 'black holes' not in topics:
         add('gravitation')
-    if len(topics) < 2:
-        if primary == 'hep-th':
-            add('quantum field theory')
-        elif not primary:
-            add('theoretical physics')
+    elif primary == 'hep-th' and len(topics) < 2:
+        add('quantum field theory')
     return topics
+
+
+def keep_topics(existing, incoming):
+    """Topics in the YAML file win; the suggestion is used only if there are none."""
+    return existing.get('topics') or incoming.get('topics') or []
 
 
 def make_record(entry_type: str, key: str, f: dict):
@@ -431,7 +469,6 @@ def find_existing(records, incoming):
 
 
 def merge_records(existing, incoming):
-    old_topics = existing.get('topics') or []
     tex_backed = existing.get('source') == 'publication.tex'
     if tex_backed:
         # Keep the TeX title/current status as the fast-moving canonical layer.
@@ -444,6 +481,8 @@ def merge_records(existing, incoming):
             existing['title_bibtex'] = incoming['title_bibtex']
         elif incoming.get('title') and incoming.get('title') != existing.get('title'):
             existing['title_bibtex'] = incoming['title']
+        else:
+            existing.pop('title_bibtex', None)
         for k, v in incoming.items():
             if k in {'id', 'title', 'authors', 'kind', 'status', 'year', 'topics', 'title_bibtex'}:
                 continue
@@ -456,7 +495,7 @@ def merge_records(existing, incoming):
             if k in {'id', 'topics'} or v is None:
                 continue
             existing[k] = v
-    existing['topics'] = merge_unique(old_topics, incoming.get('topics') or [])
+    existing['topics'] = keep_topics(existing, incoming)
     if not incoming.get('inspire_url'):
         existing.pop('inspire_bibkey', None)
         existing.pop('inspire_url', None)

@@ -14,6 +14,7 @@
   - black holes
   - quasinormal modes
   - complex scaling method
+  - Julia
   source: publication.tex
   researchmap_id: '53573359'
   researchmap_type: works
@@ -41,6 +42,7 @@
   - black holes
   - symbolic computation
   - quasinormal modes
+  - Julia
   source: publication.tex
   researchmap_id: '53573347'
   researchmap_type: works
@@ -64,7 +66,10 @@
   source: publication.tex
   topics:
   - lattice gauge theory
-  - theoretical physics
+  - generalized symmetry
+  - operads
+  - higher cup products
+  - Mathematica
   description_en: Wolfram Language package for operads, E_n-monoidal categories, and cup / higher cup products on lattice cochains. A bottom layer for categorical symmetry & lattice gauge theory, with the axioms checked by tests
   url: https://github.com/o-morikawa/Operadica
   researchmap_refs:
@@ -90,6 +95,8 @@
   topics:
   - topology
   - lattice field theory
+  - winding number
+  - gradient flow
   source: publication.tex
   researchmap_id: '48608031'
   researchmap_type: works
@@ -117,6 +124,7 @@
   - topology
   - generalized symmetry
   - symbolic computation
+  - higher cup products
   source: publication.tex
   researchmap_id: '48860714'
   researchmap_type: works
@@ -144,6 +152,7 @@
   - lattice gauge theory
   - generalized symmetry
   - Julia
+  - '''t Hooft flux'
   source: publication.tex
   researchmap_id: '48608003'
   researchmap_type: works
@@ -173,6 +182,7 @@
   topics:
   - lattice gauge theory
   - Julia
+  - Monte Carlo simulation
   source: publication.tex
 - id: software-gaugefields-jl
   type: software
@@ -189,6 +199,7 @@
   - lattice gauge theory
   - generalized symmetry
   - Julia
+  - Monte Carlo simulation
   source: publication.tex
   researchmap_id: '46889833'
   researchmap_type: works
@@ -215,6 +226,7 @@
   topics:
   - statistics
   - Julia
+  - data analysis
   source: publication.tex
   researchmap_id: '48860717'
   researchmap_type: works
@@ -242,6 +254,7 @@
   - resurgence
   - perturbation theory
   - Mathematica
+  - Borel resummation
   source: publication.tex
   researchmap_id: '46900948'
   researchmap_type: works

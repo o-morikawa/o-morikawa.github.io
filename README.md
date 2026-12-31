@@ -149,9 +149,9 @@ python scripts/build.py
 
 `site/index.html` is self-contained: CSS, JavaScript, and all database records are embedded. It can be opened directly or placed as-is on GitHub Pages. `build.sh` copies it to the repository-root `index.html` as well.
 
-The default view is `?kind=profile`. Filters are `type`, `kind`, and display language (`EN + JA`, `English`, `Japanese`). Search recursively covers every field in every record. Space-separated search terms use AND semantics: every term must occur somewhere in the same record.
+The default view is `?kind=profile`. Filters are `topic`, `type`, `kind`, and display language (`EN + JA`, `English`, `Japanese`). Search recursively covers every field in every record. Space-separated search terms use AND semantics: every term must occur somewhere in the same record.
 
-`topics` are lightweight discovery tags rather than a controlled ontology. Automatic topic inference is additive; manually added YAML topics survive later TeX/BibTeX imports.
+`topics` are discovery tags rather than a controlled ontology. Pressing a topic shows all records that have it, and pressing it again shows everything; the address (`?topic=gradient+flow`) can be shared. Topics are edited by hand in the YAML files. The importers suggest them only for a new record and never change the topics that a record already has.
 
 ## Source-native identifiers
 

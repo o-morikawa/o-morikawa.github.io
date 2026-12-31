@@ -16,6 +16,8 @@
   - black holes
   - quasinormal modes
   - complex scaling method
+  - de Sitter spacetime
+  - continuum level density
   source: publication.tex
   researchmap_refs:
   - type: misc
@@ -46,6 +48,7 @@
   - black holes
   - quasinormal modes
   - complex scaling method
+  - non-Hermitian physics
   source: publication.tex
   researchmap_refs:
   - type: misc
@@ -72,7 +75,10 @@
   volume: 81(1)
   article_number: 23pS1-9
   topics:
-  - theoretical physics
+  - exact WKB
+  - resurgence
+  - quantum mechanics
+  - connection formula
   source: publication.tex
   researchmap_refs:
   - type: misc
@@ -103,6 +109,8 @@
   - quantum resonance
   - exceptional points
   - complex scaling method
+  - geometric phase
+  - non-Hermitian physics
   source: publication.tex
   researchmap_refs:
   - type: misc
@@ -163,6 +171,8 @@
   topics:
   - quantum resonance
   - exact WKB
+  - quantum mechanics
+  - complex scaling method
   source: publication.tex
   researchmap_id: '51128062'
   researchmap_type: misc
@@ -190,6 +200,8 @@
   topics:
   - lattice gauge theory
   - generalized symmetry
+  - topology
+  - anomalies
   source: publication.tex
   j_global: '202502271580568708'
   researchmap_id: '49594061'
@@ -220,6 +232,8 @@
   topics:
   - topology
   - gradient flow
+  - winding number
+  - topological phases of matter
   source: publication.tex
   researchmap_id: '51128054'
   researchmap_type: misc
@@ -251,6 +265,7 @@
   - eigenstate thermalization hypothesis
   - quantum many-body theory
   - projective symmetry
+  - anomalies
   source: publication.tex
   researchmap_id: '51128046'
   researchmap_type: misc
@@ -279,6 +294,8 @@
   topics:
   - quantum resonance
   - exact WKB
+  - quantum mechanics
+  - nonperturbative methods
   source: publication.tex
   j_global: '202502278248352483'
   researchmap_id: '47845847'
@@ -307,6 +324,8 @@
   topics:
   - lattice gauge theory
   - generalized symmetry
+  - lattice field theory
+  - topology
   source: publication.tex
   j_global: '202402217971446919'
   researchmap_id: '45850272'
@@ -338,6 +357,8 @@
   - lattice gauge theory
   - chiral gauge theory
   - bosonization
+  - lattice field theory
+  - excision method
   source: publication.tex
   j_global: '202502234377619864'
   researchmap_id: '47869260'
@@ -371,6 +392,9 @@
   topics:
   - lattice gauge theory
   - generalized symmetry
+  - lattice field theory
+  - higher-group symmetry
+  - instantons
   source: publication.tex
   j_global: '202302260250037895'
   researchmap_id: '43502704'
@@ -403,6 +427,9 @@
   topics:
   - lattice gauge theory
   - generalized symmetry
+  - lattice field theory
+  - excision method
+  - anomalies
   source: publication.tex
   j_global: '202302241386562671'
   researchmap_id: '43502699'
@@ -435,6 +462,9 @@
   topics:
   - lattice gauge theory
   - topology
+  - generalized symmetry
+  - '''t Hooft flux'
+  - anomalies
   source: publication.tex
   j_global: '202302255016737097'
   researchmap_id: '43502686'
@@ -464,9 +494,11 @@
   volume: 77(2)
   article_number: 6pA132-12
   topics:
-  - lattice gauge theory
+  - anomalies
   - gauge theory
   - anomaly matching
+  - generalized symmetry
+  - chiral symmetry breaking
   source: publication.tex
   j_global: '202302285992771528'
   researchmap_id: '42736117'
@@ -496,8 +528,11 @@
   volume: 77(1)
   article_number: 15pA132-10
   topics:
+  - lattice field theory
   - gradient flow
-  - theoretical physics
+  - renormalization group
+  - O(N) sigma model
+  - infrared fixed point
   source: publication.tex
   j_global: '202202213098911246'
   researchmap_id: '42736103'
@@ -527,6 +562,8 @@
   topics:
   - resurgence
   - semiclassical field theory
+  - compactified field theory
+  - renormalons
   source: publication.tex
   j_global: '202102224526074437'
   researchmap_id: '42736059'
@@ -556,6 +593,8 @@
   - Landau–Ginzburg model
   - supersymmetry
   - conformal field theory
+  - lattice field theory
+  - numerical simulation
   source: publication.tex
   doi: 10.11316/jpsgaiyo.74.2.0_44
   doi_url: https://doi.org/10.11316/jpsgaiyo.74.2.0_44
