@@ -184,6 +184,18 @@ def doi_from_merge(m):
     return vals[0] if vals else None
 
 
+def match_by_doi(records, doi):
+    """Record whose DOI, or DOI link given as its URL, equals doi."""
+    if not doi:
+        return None
+    want = re.sub(r'^https?://(dx\.)?doi\.org/', '', str(doi).strip(), flags=re.I).lower()
+    for r in records:
+        for v in (r.get('doi'), r.get('doi_url'), r.get('url')):
+            if v and re.sub(r'^https?://(dx\.)?doi\.org/', '', str(v).strip(), flags=re.I).lower() == want:
+                return r
+    return None
+
+
 def record_text(r):
     vals = [r.get('title_en'), r.get('title'), r.get('event_en'), r.get('organization_en'), r.get('description_en'), r.get('work_title_en')]
     return ' '.join(str(x) for x in vals if x)
@@ -439,17 +451,23 @@ for e in rms['misc']:
     te = bi(m.get('paper_title'),'en') or bi(m.get('paper_title'),'ja')
     d = m.get('publication_date')
     arxiv = arxiv_from_merge(m)
-    if arxiv:
+    doi = doi_from_merge(m)
+    # A preprint may be on Zenodo instead of arXiv; it is then known by its DOI.
+    if arxiv or match_by_doi(pubs, doi) is not None or (doi or '').lower().startswith('10.5281/zenodo.'):
         target = match_by_rm_id(pubs, ins, 'misc')
-        if target is None:
+        if target is None and arxiv:
             target = next((r for r in pubs if str(r.get('arxiv') or '').lower()==arxiv.lower()),None)
+        if target is None:
+            target = match_by_doi(pubs, doi)
         if target is None:
             target = best_match(pubs, te, d, None, min_score=.93, used=used_pubs)
         if target is None:
             target={'id':f'researchmap:misc:{ins["id"]}','type':'publications','kind':'paper','status':'preprint',
                     'title':te,'title_ja':bi(m.get('paper_title'),'ja'),'authors':names(m.get('authors'),'en') or names(m.get('authors'),'ja'),
-                    'arxiv':arxiv,'arxiv_url':f'https://arxiv.org/abs/{arxiv}','year':int(d[:4]) if d and d[:4].isdigit() else None,
+                    'year':int(d[:4]) if d and d[:4].isdigit() else None,
                     'source':'researchmap'}
+            if arxiv:target.update(arxiv=arxiv,arxiv_url=f'https://arxiv.org/abs/{arxiv}')
+            elif doi:target.update(doi=doi,doi_url=f'https://doi.org/{doi}')
             pubs.append(target);stats['misc_preprints']['added']+=1
         else:stats['misc_preprints']['matched']+=1
         used_pubs.add(id(target)); add_rm_ref(target,ins,'misc',primary=not bool(target.get('researchmap_id')))

@@ -1,4 +1,4 @@
-- id: presentation-2026-12-14-mathematica-applications-in-theoretical-particle-physics
+- id: researchmap:presentations:55728744
   type: presentations
   kind: talk
   role: self
@@ -15,6 +15,25 @@
   topics:
   - theoretical physics
   source: presentation.tex
+  researchmap_refs:
+  - type: presentations
+    id: '55728744'
+    url: https://researchmap.jp/o-morikawa/presentations/55728744
+  researchmap_id: '55728744'
+  researchmap_type: presentations
+  researchmap_url: https://researchmap.jp/o-morikawa/presentations/55728744
+  researchmap_profile_url: https://researchmap.jp/o-morikawa
+  legacy_ids:
+  - presentation-2026-12-14-mathematica-applications-in-theoretical-particle-physics
+  title_ja: 素粒子論研究者のMathematica活用法
+  event_ja: Wolframバーチャルコンファレンス Japan 2026
+  presenters_en:
+  - Okuto Morikawa
+  presenters_ja:
+  - 森川億人
+  languages:
+  - jpn
+  researchmap_presentation_type: invited_oral_presentation
 - id: researchmap:presentations:55627467
   type: presentations
   kind: talk

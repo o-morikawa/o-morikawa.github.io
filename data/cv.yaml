@@ -11,6 +11,20 @@
   title_en: Review (Mathematical Reviews / MathSciNet) of T. Tlas, ``On the preservation of quasilocality by the integration-out transformation,'' Ann. Henri Poincar\'e 27 (2026), no. 7, 2723
   start_date: 2026-11
   source: cv.tex
+  researchmap_refs:
+  - type: academic_contribution
+    id: '55728747'
+    url: https://researchmap.jp/o-morikawa/academic_contribution/55728747
+  researchmap_id: '55728747'
+  researchmap_type: academic_contribution
+  researchmap_url: https://researchmap.jp/o-morikawa/academic_contribution/55728747
+  researchmap_profile_url: https://researchmap.jp/o-morikawa
+  title_ja: Review (Mathematical Reviews / MathSciNet) of T. Tlas, "On the preservation of quasilocality by the integration-out transformation," Ann. Henri Poincaré 27 (2026), no. 7, 2723
+  researchmap_title_en: Review (Mathematical Reviews / MathSciNet) of T. Tlas, "On the preservation of quasilocality by the integration-out transformation," Ann. Henri Poincaré 27 (2026), no. 7, 2723
+  organization_ja: American Mathematical Society
+  organization_en: American Mathematical Society
+  researchmap_roles:
+  - peer_review
 - id: cv-science-lab-2026b
   type: cv
   kind: teaching

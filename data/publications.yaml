@@ -149,6 +149,14 @@
   bibtex_source: sources/ref_om.bib
   legacy_ids:
   - publication-2026-stable-computation-of-black-hole-ringdown-across-exceptional-points-with
+  researchmap_refs:
+  - type: misc
+    id: '55780857'
+    url: https://researchmap.jp/o-morikawa/misc/55780857
+  researchmap_id: '55780857'
+  researchmap_type: misc
+  researchmap_url: https://researchmap.jp/o-morikawa/misc/55780857
+  researchmap_profile_url: https://researchmap.jp/o-morikawa
 - id: Watanabe:2026jmd
   type: publications
   kind: proceedings
@@ -495,6 +503,14 @@
   bibtex_source: sources/ref_om.bib
   legacy_ids:
   - publication-undated-operadica-operads-e-n-monoidal-categories-and-lattice-cochains-in-the-wo
+  researchmap_refs:
+  - type: misc
+    id: '55728731'
+    url: https://researchmap.jp/o-morikawa/misc/55728731
+  researchmap_id: '55728731'
+  researchmap_type: misc
+  researchmap_url: https://researchmap.jp/o-morikawa/misc/55728731
+  researchmap_profile_url: https://researchmap.jp/o-morikawa
 - id: Morikawa:2026mzj
   type: publications
   kind: paper
@@ -535,6 +551,15 @@
   legacy_ids:
   - publication-undated-the-changing-meaning-of-one-loop-exactness-in-n-2-supersymmetric-yang-mi
   - Morikawa:2026xxx
+  researchmap_refs:
+  - type: misc
+    id: '55170257'
+    url: https://researchmap.jp/o-morikawa/misc/55170257
+  researchmap_id: '55170257'
+  researchmap_type: misc
+  researchmap_url: https://researchmap.jp/o-morikawa/misc/55170257
+  researchmap_profile_url: https://researchmap.jp/o-morikawa
+  title_ja: The Changing Meaning of One-Loop Exactness in $\mathcal{N}=2$ Supersymmetric Yang--Mills Theory
 - id: '3210307'
   type: publications
   kind: paper
@@ -563,6 +588,15 @@
   authors_latex:
   - O. Morikawa
   - S. Ogawa
+  researchmap_refs:
+  - type: misc
+    id: '55093618'
+    url: https://researchmap.jp/o-morikawa/misc/55093618
+  researchmap_id: '55093618'
+  researchmap_type: misc
+  researchmap_url: https://researchmap.jp/o-morikawa/misc/55093618
+  researchmap_profile_url: https://researchmap.jp/o-morikawa
+  title_ja: A physical connection criterion for reaction-coordinate reduction in quantum-field tunneling
 - id: Morikawa:2025inx
   type: publications
   kind: paper
