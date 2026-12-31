@@ -20,6 +20,27 @@
   volume: LATTICE2026
   pages: '305'
   doi_url: https://doi.org/10.22323/1.542.0305
+- id: publication-2026-stable-computation-of-black-hole-ringdown-across-exceptional-points-with
+  type: publications
+  kind: paper
+  status: preprint
+  authors:
+  - O. Morikawa
+  - T. Hirose
+  - S. Ogawa
+  title: Stable computation of black-hole ringdown across exceptional points with the Riesz projector
+  year: 2026
+  source: publication.tex
+  arxiv: '2612.47718'
+  arxiv_url: https://arxiv.org/abs/2612.47718
+  arxiv_date: 2026-12
+  arxiv_class: gr-qc
+  affiliation_period: RIKEN (iTHEMS)
+  affiliation_basis: arXiv:2612.47718
+  topics:
+  - black holes
+  - quasinormal modes
+  - exceptional points
 - id: Ogawa:2026cgq
   type: publications
   kind: paper

@@ -164,9 +164,10 @@ lang: en
    "Does an exceptional point enhance or suppress the Sommerfeld effect?,"  
    [arXiv:27xx.xxxxx (hep-ph)].  
 
-1. O. Morikawa, S. Ogawa and T. Hirose,  
-   "Numerical stability of black-hole response at exceptional points from Riesz contour moments,"  
-   [arXiv:26xx.xxxxx (hep-th)].  
+1. O. Morikawa, T. Hirose and S. Ogawa,  
+   "Stable computation of black-hole ringdown across exceptional points with the Riesz projector,"  
+   [arXiv:2612.47718 (gr-qc)](https://arxiv.org/abs/2612.47718),
+   [INSPIRE].  
 
 1. O. Morikawa,  
    "Operadica: operads, $E_n$-monoidal categories and lattice cochains in the Wolfram Language,"  
