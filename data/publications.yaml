@@ -496,10 +496,6 @@
   title_bibtex: 'Operadica: operads, E\_n-monoidal categories and lattice cochains in the Wolfram Language'
   affiliation_period: Unknown
   affiliation_basis: no arXiv identifier
-  doi: 10.5281/zenodo.25563844
-  doi_url: https://doi.org/10.5281/zenodo.25563844
-  inspire_bibkey: Morikawa_Operadica_operads_E_n-monoidal_2026
-  inspire_url: https://inspirehep.net/literature?q=texkeys%3AMorikawa_Operadica_operads_E_n-monoidal_2026
   bibtex_source: sources/ref_om.bib
   legacy_ids:
   - publication-undated-operadica-operads-e-n-monoidal-categories-and-lattice-cochains-in-the-wo
@@ -511,6 +507,8 @@
   researchmap_type: misc
   researchmap_url: https://researchmap.jp/o-morikawa/misc/55728731
   researchmap_profile_url: https://researchmap.jp/o-morikawa
+  doi_zenodo: 10.5281/zenodo.25563844
+  doi_zenodo_url: https://doi.org/10.5281/zenodo.25563844
 - id: Morikawa:2026mzj
   type: publications
   kind: paper
@@ -540,13 +538,12 @@
   topics:
   - lattice gauge theory
   - supersymmetry
-  url: https://doi.org/10.5281/zenodo.23168337
   title_bibtex: The Changing Meaning of One-Loop Exactness in $\mathcal{N}=2$ Supersymmetric Yang--Mills Theory
   affiliation_period: Unknown
   affiliation_basis: no arXiv identifier
   report_number: RIKEN-iTHEMS-Report-26
   inspire_bibkey: '3213525'
-  inspire_url: https://inspirehep.net/literature?q=texkeys%3A3213525
+  inspire_url: https://inspirehep.net/literature/3213525
   bibtex_source: sources/ref_om.bib
   legacy_ids:
   - publication-undated-the-changing-meaning-of-one-loop-exactness-in-n-2-supersymmetric-yang-mi
@@ -560,6 +557,8 @@
   researchmap_url: https://researchmap.jp/o-morikawa/misc/55170257
   researchmap_profile_url: https://researchmap.jp/o-morikawa
   title_ja: The Changing Meaning of One-Loop Exactness in $\mathcal{N}=2$ Supersymmetric Yang--Mills Theory
+  doi_zenodo: 10.5281/zenodo.23168337
+  doi_zenodo_url: https://doi.org/10.5281/zenodo.23168337
 - id: '3210307'
   type: publications
   kind: paper
@@ -577,10 +576,9 @@
   - theoretical physics
   - lattice gauge theory
   - supersymmetry
-  url: https://doi.org/10.5281/zenodo.23050742
   affiliation_basis: no arXiv identifier
   inspire_bibkey: '3210307'
-  inspire_url: https://inspirehep.net/literature?q=texkeys%3A3210307
+  inspire_url: https://inspirehep.net/literature/3210307
   bibtex_source: sources/ref_om.bib
   legacy_ids:
   - publication-undated-a-physical-connection-criterion-for-reaction-coordinate-reduction-in-qua
@@ -597,6 +595,8 @@
   researchmap_url: https://researchmap.jp/o-morikawa/misc/55093618
   researchmap_profile_url: https://researchmap.jp/o-morikawa
   title_ja: A physical connection criterion for reaction-coordinate reduction in quantum-field tunneling
+  doi_zenodo: 10.5281/zenodo.23050742
+  doi_zenodo_url: https://doi.org/10.5281/zenodo.23050742
 - id: Morikawa:2025inx
   type: publications
   kind: paper

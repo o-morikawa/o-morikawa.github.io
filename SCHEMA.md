@@ -102,6 +102,8 @@ A dated, individually identified peer review is an `activity`; a standing refere
 - `title_en`: canonical English title in locally classified publication families such as editorials/meeting abstracts.
 - `authors`, `authors_latex`: canonical/enrichment author representations.
 - `arxiv`, DOI, journal metadata, `inspire_bibkey`, and links are retained when available.
+- `doi`, `doi_url`: DOI of the journal version, shown as "DOI" in the viewer.
+- `doi_zenodo`, `doi_zenodo_url`: DOI of a preprint on Zenodo, shown as "Zenodo". A Zenodo DOI given as `doi` or `url` in the TeX, BibTeX, or ResearchMap source is always stored here, so it is kept when the paper gets a journal DOI later.
 - `bibtex_source`: BibTeX provenance.
 - `topics`: lightweight discovery tags, not a controlled ontology. Automatic inference is additive and does not remove manual topics.
 

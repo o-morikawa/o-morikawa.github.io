@@ -12,7 +12,7 @@ from pathlib import Path
 import yaml
 
 from id_utils import promote_id
-from sync_utils import merge_unique
+from sync_utils import merge_unique, set_zenodo
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'data'
@@ -190,7 +190,7 @@ def match_by_doi(records, doi):
         return None
     want = re.sub(r'^https?://(dx\.)?doi\.org/', '', str(doi).strip(), flags=re.I).lower()
     for r in records:
-        for v in (r.get('doi'), r.get('doi_url'), r.get('url')):
+        for v in (r.get('doi'), r.get('doi_zenodo'), r.get('url')):
             if v and re.sub(r'^https?://(dx\.)?doi\.org/', '', str(v).strip(), flags=re.I).lower() == want:
                 return r
     return None
@@ -467,7 +467,7 @@ for e in rms['misc']:
                     'year':int(d[:4]) if d and d[:4].isdigit() else None,
                     'source':'researchmap'}
             if arxiv:target.update(arxiv=arxiv,arxiv_url=f'https://arxiv.org/abs/{arxiv}')
-            elif doi:target.update(doi=doi,doi_url=f'https://doi.org/{doi}')
+            elif doi:set_zenodo(target,doi)
             pubs.append(target);stats['misc_preprints']['added']+=1
         else:stats['misc_preprints']['matched']+=1
         used_pubs.add(id(target)); add_rm_ref(target,ins,'misc',primary=not bool(target.get('researchmap_id')))
@@ -495,6 +495,7 @@ for e in rms['misc']:
 
 pubs.sort(key=lambda r:(str(r.get('arxiv_date') or f"{r.get('year',0)}-00"),str(r.get('id') or '')),reverse=True)
 other.sort(key=lambda r:(str(r.get('year') or ''),str(r.get('id') or '')),reverse=True)
+for r in pubs:set_zenodo(r)
 save_yaml('publications.yaml',pubs);save_yaml('other_publications.yaml',other)
 
 

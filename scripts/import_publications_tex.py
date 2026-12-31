@@ -7,9 +7,9 @@ from pathlib import Path
 
 from import_bib import arxiv_date, affiliation_from_arxiv, infer_topics, tex_to_text
 from sync_utils import (
-    load_yaml, merge_unique, norm, same_author_list, save_yaml, section_text,
-    similarity, slug, split_top_level_items, load_zero_arg_macros,
-    expand_zero_arg_macros,
+    expand_zero_arg_macros, load_yaml, load_zero_arg_macros, match_zenodo,
+    merge_unique, norm, same_author_list, save_yaml, section_text, set_zenodo,
+    similarity, slug, split_top_level_items,
 )
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -145,6 +145,8 @@ def scholarly_record(raw: str, section: str):
         rec['arxiv_class'] = primary
     if rec.get('doi'):
         rec['doi_url'] = f'https://doi.org/{rec["doi"]}'
+    zm = re.search(r'https://doi\.org/10\.5281/zenodo\.\d+', raw)
+    set_zenodo(rec, zm.group(0) if zm else None)
     if section == 'thesis':
         dm = re.search(r'\\DOI\{([^{}]+)\}', raw)
         hm = re.search(r'\\HDL\{([^{}]+)\}', raw)
@@ -259,6 +261,8 @@ def find_match(records, incoming, title_key):
     if doi:
         for r in records:
             if str(r.get('doi') or '').lower() == doi: return r
+    r = match_zenodo(records, incoming)
+    if r is not None: return r
     url = incoming.get('url')
     if url:
         for r in records:
@@ -276,6 +280,8 @@ def find_match(records, incoming, title_key):
 
 def upsert(path: Path, incoming, title_key: str, scholarly=False):
     records = load_yaml(path)
+    if scholarly:
+        records = [set_zenodo(r) for r in records]
     added = updated = 0
     for inc in incoming:
         if not inc: continue

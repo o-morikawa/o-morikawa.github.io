@@ -9,7 +9,7 @@ from urllib.parse import quote
 import yaml
 
 from id_utils import promote_id
-from sync_utils import merge_unique, norm, same_author_list, similarity
+from sync_utils import match_zenodo, merge_unique, norm, same_author_list, set_zenodo, similarity
 
 
 def split_entries(text: str):
@@ -375,6 +375,7 @@ def make_record(entry_type: str, key: str, f: dict):
     if f.get('doi'):
         record['doi'] = f['doi']
         record['doi_url'] = f'https://doi.org/{f["doi"]}'
+    set_zenodo(record, f.get('url'))
     for src, dst in [
         ('journal', 'journal'), ('volume', 'volume'), ('number', 'number'),
         ('pages', 'pages'), ('school', 'school'), ('reportNumber', 'report_number'),
@@ -382,8 +383,13 @@ def make_record(entry_type: str, key: str, f: dict):
     ]:
         if f.get(src):
             record[dst] = tex_to_text(f[src])
-    record['inspire_bibkey'] = key
-    record['inspire_url'] = 'https://inspirehep.net/literature?q=' + quote('texkeys:' + key, safe='')
+    if key.isdigit():
+        # INSPIRE uses the record number as the citation key when there is no texkey.
+        record['inspire_bibkey'] = key
+        record['inspire_url'] = f'https://inspirehep.net/literature/{key}'
+    elif re.fullmatch(r'[^\s:]+:\d{4}[a-z]{2,4}', key):
+        record['inspire_bibkey'] = key
+        record['inspire_url'] = 'https://inspirehep.net/literature?q=' + quote('texkeys:' + key, safe='')
     record['topics'] = infer_topics(title, f)
     return record
 
@@ -409,6 +415,9 @@ def find_existing(records, incoming):
         for r in records:
             if str(r.get('doi') or '').lower() == str(doi).lower():
                 return r
+    r = match_zenodo(records, incoming)
+    if r is not None:
+        return r
     title = incoming.get('title')
     exact = [r for r in records if norm(r.get('title') or r.get('title_en')) == norm(title)]
     if len(exact) == 1:
@@ -448,6 +457,9 @@ def merge_records(existing, incoming):
                 continue
             existing[k] = v
     existing['topics'] = merge_unique(old_topics, incoming.get('topics') or [])
+    if not incoming.get('inspire_url'):
+        existing.pop('inspire_bibkey', None)
+        existing.pop('inspire_url', None)
     existing['bibtex_source'] = 'sources/ref_om.bib'
     promote_id(existing, incoming['id'])
     return existing
@@ -467,7 +479,7 @@ def main():
         raise ValueError('Duplicate citation keys in BibTeX')
 
     if args.merge and args.output.exists():
-        records = yaml.safe_load(args.output.read_text(encoding='utf-8')) or []
+        records = [set_zenodo(r) for r in yaml.safe_load(args.output.read_text(encoding='utf-8')) or []]
         added = updated = 0
         for inc in incoming:
             target = find_existing(records, inc)

@@ -154,6 +154,33 @@ def similarity(a, b) -> float:
     return SequenceMatcher(None, aa, bb).ratio()
 
 
+def zenodo_doi(value):
+    """Zenodo DOI given as a bare DOI or as a doi.org link; None for any other DOI."""
+    m = re.fullmatch(r'(?:https?://(?:dx\.)?doi\.org/)?(10\.5281/zenodo\.\d+)', str(value or '').strip(), re.I)
+    return m.group(1).lower() if m else None
+
+
+def set_zenodo(rec, value=None):
+    """Keep a Zenodo DOI in doi_zenodo, so that doi is only for the journal version."""
+    found = zenodo_doi(value)
+    for k in ('url', 'doi'):
+        z = zenodo_doi(rec.get(k))
+        if z:
+            found = found or z
+            rec.pop(k)
+            if k == 'doi':
+                rec.pop('doi_url', None)
+    if found:
+        rec['doi_zenodo'] = found
+        rec['doi_zenodo_url'] = f'https://doi.org/{found}'
+    return rec
+
+
+def match_zenodo(records, incoming):
+    z = incoming.get('doi_zenodo')
+    return next((r for r in records if z and r.get('doi_zenodo') == z), None)
+
+
 def author_signature(name: str) -> str:
     parts = norm(name).split()
     return parts[-1] if parts else ''
